@@ -1,0 +1,556 @@
+АВТОРЫ И ЛИЦЕНЗИИ
+
+Здесь перечислено всё, что сделано не нами.
+
+ИКОНКИ
+
+Иконки взяты с сайта https://game-icons.net и распространяются по лицензии Creative Commons Attribution 3.0 (CC BY 3.0), https://creativecommons.org/licenses/by/3.0/. Мы изменили их: убрали чёрный фон, обрезали поля и перевели в PNG.
+
+Icons made by Delapouite (delapouite.com): 172 шт.: tech_weaving (sewing-string), tech_pottery (painted-pottery), tech_storage (granary), tech_healing (herbs-bundle), tech_burial (dolmen), tech_husbandry (sheep), tech_council (discussion), tech_hides (animal-hide), tech_palisade (palisade), tech_ambush (spiky-pit), tech_plough (plow), tech_irrigation (well), tech_wheel (stone-wheel), tech_mathematics (abacus), tech_composite_bow (bow-arrow), tech_walls (stone-wall), tech_standing_guard (guards), tech_coinage (two-coins), tech_sailing (drakkar), tech_aqueduct (aqueduct), tech_concrete (stone-bridge), tech_philosophy (think), tech_citizenship (roman-toga), tech_drama (theater-curtains), tech_libraries (bookshelf), tech_medicine_school (caduceus), tech_cavalry (cavalry), tech_treaties (shaking-hands), tech_military_camp (camping-tent), tech_mills (windmill), tech_heavy_plough (buffalo-head), tech_monasteries (church), tech_university (graduate-cap), tech_feudal_levy (pitchfork), tech_trebuchet (trebuchet), tech_new_crops (corn), tech_manufactory (yarn), tech_blast_furnace (furnace), tech_humanism (vitruvian-man), tech_academies (telescope), tech_gunpowder (powder-bag), tech_drill (drum), tech_steam (valve), tech_factory (factory), tech_railway (steam-locomotive), tech_steel (i-beam), tech_stock_exchange (chart), tech_medicine (stethoscope), tech_mass_press (newspaper), tech_general_staff (captain-hat-profile), tech_logistics (truck), tech_fertilizer (fertilizer-bag), tech_oil_refining (oil-rig), tech_globalization (cargo-ship), tech_broadcast (radio-tower), tech_antibiotics (medicine-pills), tech_welfare (family-house), tech_aviation (jet-fighter), tech_vertical_farms (greenhouse), tech_nanofabrication (nano-bot), tech_asteroid_metals (asteroid), tech_universal_income (receive-money), tech_climate_control (thermometer-hot), tech_exosuits (battle-mech), tech_drones (delivery-drone), b_farm (barn), b_market (shop), b_science (book-pile), b_temple (greek-temple), b_barracks (barracks), b_port (harbor-dock), b_road (stone-path), b_power (power-generator), res_fish (double-fish), res_furs (fur-shirt), res_horses (horseshoe), res_marble (ionic-column), res_spices (chili-pepper), res_silk (rolled-cloth), res_coal (coal-wagon), w_megaliths (dolmen), w_pyramid (great-pyramid), w_lighthouse (lighthouse), w_arena (coliseum), w_cathedral (church), w_palace_city (pagoda), w_observatory (observatory), p_satellites (satellite-communication), p_station (defense-satellite), p_moon_base (habitat-dome), p_belt (asteroid), p_ark (spaceship), law_chiefdom (tribal-gear), law_kingship (throne-king), law_republic (roman-toga), law_absolutism (imperial-crown), law_parliament (public-speaker), law_democracy (vote), law_palace (egyptian-temple), law_serfdom (farmer), law_mercantilism (chest), law_planned (factory), law_automation (robot-grab), law_custom (totem), law_castes (human-pyramid), law_estates (three-friends), law_schooling (teacher), law_militia (pitchfork), law_retinue (sword-brandish), law_legions (roman-shield), law_mercenaries (receive-money), law_contract (contract), law_pantheon (greek-temple), law_philosophy_law (think), law_tolerance (peace-dove), law_ideology (megaphone), law_cosmism (galaxy), g_food (bread), g_materials (wood-pile), g_goods (cardboard-box), f_coin (coins), u_ranged (archer), t_plains (grass), t_hills (hills), t_desert (cactus), t_jungle (jungle), t_marsh (swamp), ui_gold (coins), ui_manpower (person), ui_pop (village), ui_army (tribal-shield), ui_ship (caravel), ui_peace (peace-dove), ui_alliance (shaking-hands), ui_vassal (kneeling), ui_claim (flag-objective), ui_pact (scroll-quill), ui_market (shop), ui_menu (hamburger-menu), ui_save (save), ui_load (open-folder), ui_exit (exit-door), ui_next (next-button), ui_check (check-mark), ui_map_population (meeple-group), ui_map_order (ionic-column), ui_plague (plague-doctor-profile), ui_revolt (torch), ui_climate (thermometer-hot), ui_settle (camping-tent), ui_morale (knight-banner), ui_split (split-arrows), ui_ledger (notebook), ui_legacy (tree-roots), ui_wonder (great-pyramid), ui_ruler (throne-king), ui_general (captain-hat-profile), ui_star (round-star), ui_road (path-distance), ui_music (musical-notes), ui_screen (tv), h_02 (bear-head), h_11 (tropical-fish), h_15 (polar-star), h_17 (oak-leaf), h_19 (fleur-de-lys), h_26 (thor-hammer), h_28 (drakkar), h_31 (eye-of-horus), h_32 (ship-wheel), h_38 (triquetra), h_39 (griffin-symbol).
+
+Icons made by Lorc (lorcblog.blogspot.com): 151 шт.: tech_gathering (wheat), tech_fishing (fishing-net), tech_stone_tools (stone-axe), tech_fire_tales (campfire), tech_signs (rune-stone), tech_spears (stone-spear), tech_tracking (paw-print), tech_war_dance (tribal-mask), tech_bronze (metal-bar), tech_quarry (stone-block), tech_weights (scales), tech_writing (quill-ink), tech_priesthood (ankh), tech_calendar (sundial), tech_epics (lyre), tech_bronze_armor (crested-helmet), tech_envoys (scroll-unfurled), tech_ironworking (anvil), tech_glass (wine-glass), tech_provinces (eagle-emblem), tech_phalanx (spears), tech_steel_blade (sword-smithing), tech_three_field (field), tech_guilds (hammer-nails), tech_horse_collar (horse-head), tech_theology (holy-grail), tech_chancery (wax-seal), tech_common_law (gavel), tech_vernacular (open-book), tech_castles (castle), tech_plate (visored-helm), tech_navigation (compass), tech_banking (cash), tech_diplomats (top-hat), tech_cartography (treasure-map), tech_bureaucracy (papers), tech_field_artillery (cannon), tech_ship_of_line (galleon), tech_chemistry (bubbling-flask), tech_nationalism (flying-flag), tech_sociology (rally-the-troops), tech_evolution (monkey), tech_conscription (pointing), tech_electrification (light-bulb), tech_plastics (molecule), tech_computers (processor), tech_genetics (dna2), tech_ecology (recycle), tech_armor (tank), tech_combined_arms (bombing-run), tech_radar (radar-dish), tech_special_forces (parachute), tech_robotics (mechanical-arm), tech_orbital (rocket), tech_gene_therapy (syringe), tech_neural_link (brain), tech_xenology (alien-stare), tech_shield (shield-echoes), tech_orbital_strike (satellite), b_mine (mining), b_workshop (anvil-impact), b_arsenal (swords-emblem), b_fort (stone-tower), res_salt (powder), res_iron (metal-bar), res_wine (grapes), res_uranium (radioactive), res_rare (crystal-growth), w_collider (atomic-slashes), law_feudal (castle), law_dictatorship (mailed-fist), law_commune (campfire), law_slavery (manacles), law_free_market (trade), law_civic (scales), law_enlightened (candle-light), law_open_net (world), law_draft (pointing), law_autonomous (sentry-gun), law_ancestors (haunting), law_faith (prayer), g_arms (crossed-swords), g_energy (power-lightning), f_land (wheat), f_sword (broadsword), f_book (book-cover), u_infantry (barbute), u_mobile (horse-head), t_forest (pine-tree), t_mountains (mountains), t_tundra (snowflake-1), t_water (waves), t_waste (desert-skull), ui_influence (wax-seal), ui_order (scales), ui_glory (laurels), ui_threat (burning-eye), ui_era (hourglass), ui_battle (crossed-swords), ui_war (mailed-fist), ui_trade (trade), ui_nation (flying-flag), ui_laws (gavel), ui_tech (erlenmeyer), ui_diplomacy (conversation), ui_space (rocket), ui_settings (gears), ui_lock (padlock), ui_search (magnifying-glass), ui_map_political (jigsaw-piece), ui_map_terrain (mountains), ui_map_diplomacy (world), ui_warning (hazard-sign), ui_event (scroll-unfurled), ui_crown (crown), ui_nuke (mushroom-cloud), ui_explore (spyglass), ui_build (hammer-nails), ui_time (stopwatch), ui_attack (broadsword), ui_speed (sprint), ui_disband (tattered-banner), ui_retreat (return-arrow), ui_adviser (owl), ui_mission (archery-target), ui_book (open-book), ui_province (treasure-map), h_00 (eagle-emblem), h_01 (lion), h_03 (wolf-head), h_05 (horse-head), h_06 (bull-horns), h_07 (boar-tusks), h_08 (snake), h_09 (dragon-head), h_10 (raven), h_12 (bee), h_13 (sun), h_16 (oak), h_18 (rose), h_20 (stone-tower), h_21 (key), h_22 (battle-axe), h_23 (crossed-swords), h_24 (barbed-spear), h_25 (high-shot), h_27 (anchor), h_29 (crown), h_34 (peaks), h_35 (big-wave), h_37 (hunting-horn).
+
+Icons made by Skoll: 10 шт.: tech_stirrup (mounted-knight), tech_bayonet (bayonet), tech_rifling (winchester-rifle), tech_machine_gun (machine-gun), tech_fusion (atom), res_oil (oil-drum), law_knighthood (mounted-knight), law_secular (atom), ui_siege (siege-ram), ui_governor (chess-rook).
+
+Icons made by Sbed (opengameart.org/content/95-game-icons): 7 шт.: tech_nuclear (nuclear), ui_close (cancel), ui_defense (shield), ui_help (help), ui_death (death-skull), h_30 (hand), h_36 (death-skull).
+
+Icons made by Lord Berandas (berandas.deviantart.com): 5 шт.: tech_scientific_method (microscope), tech_ai (artificial-intelligence), tech_cyberwar (computing), law_technocracy (artificial-intelligence), ui_science (microscope).
+
+Icons made by Caro Asercion: 3 шт.: tech_mechanical_clock (clock-tower), res_game (deer), h_04 (deer-head).
+
+Icons made by Cathelineau: 2 шт.: tech_chariots (chariot), tech_ironclads (iron-hulled-warship).
+
+Icons made by Carl Olsen (twitter.com/unstoppableCarl): 2 шт.: tech_longbow (crossbow), h_33 (flame).
+
+Icons made by Faithtoken (fungustoken.deviantart.com): 2 шт.: res_copper (ore), ui_map_resources (minerals).
+
+Icons made by Guard13007 (guard13007.com): 2 шт.: ui_pause (pause-button), ui_play (play-button).
+
+Icons made by game-icons.net (папка badges): 2 шт.: ui_plus (plus), ui_minus (minus).
+
+Icons made by HeavenlyDog (gnomosygoblins.blogspot.com): 1 шт.: tech_siegecraft (catapult).
+
+Icons made by Willdabeast (wjbstories.blogspot.com): 1 шт.: res_gold (gold-bar).
+
+Нарисованы для этой игры: tech_code_of_laws, tech_printing, tech_bastions, tech_telegraph, tech_assembly_line, tech_railgun, w_gardens, w_crystal_hall, w_iron_tower, w_great_dam, w_space_elevator, p_mars, law_equal_rights, ui_arrow, ui_front, ui_merge, ui_mouse, ui_eye, h_14.
+
+КАРТИНЫ И ФОТОГРАФИИ
+
+Все изображения находятся в общественном достоянии или выпущены под CC0. Статус проверен на странице источника. Мы кадрировали их и слегка изменили цвет. NASA и музеи не участвовали в создании игры и не одобряли её.
+
+era_5: Адольф фон Менцель. Железопрокатный завод. 1872–1875. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Eisenwalzwerk_-_Google_Art_Project.jpg
+era_7: NASA, Роскосмос, экипаж МКС-56. Международная космическая станция после расстыковки «Союза». 2018. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:ISS-56_International_Space_Station_fly-around_(05).jpg
+hunt: Альберт Бирштадт. Последние из бизонов. 1888. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:The_Last_of_the_Buffalo.jpg
+plague: Жюль-Эли Делоне. Чума в Риме. 1869. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Peste_%C3%A0_Rome_(Delaunay).jpg
+harvest: Питер Брейгель Старший. Жатва. 1565. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/435809
+harvest_3: Жан-Франсуа Милле. Стога. Осень. около 1874. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/437097
+battle: Василий Суриков. Покорение Сибири Ермаком Тимофеевичем. 1895. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Surikov_Pokoreniye_Sibiri_Yermakom.jpg
+battle_2: Элизабет Томпсон, леди Батлер. Шотландия навсегда!. 1881. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Scotland_Forever!.jpg
+battle_3: Ян Матейко. Грюнвальдская битва. 1878. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Jan_Matejko,_Bitwa_pod_Grunwaldem.jpg
+siege: Дэвид Робертс. Осада и разрушение Иерусалима. 1850. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:David_Roberts_-_The_Siege_and_Destruction_of_Jerusalem_by_the_Romans_Under_the_Command_of_Titus,_A.D._70.jpg
+siege_3: Эдуар Детайль. Оборона Шампиньи. 1879. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/436188
+revolt: Анри Феликс Филиппото. Ламартин у парижской ратуши отвергает красный флаг. около 1848. Лицензия: CC0. https://commons.wikimedia.org/wiki/File:Philippoteaux_-_Lamartine_in_front_of_the_Town_Hall_of_Paris_rejects_the_red_flag.jpg
+revolt_3: Илья Репин. 17 октября 1905 года. 1907–1911. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Repin_17October.jpg
+court: Жан-Леон Жером. Приём Великого Конде в Версале. 1878. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:R%C3%A9ception_du_Grand_Cond%C3%A9_par_Louis_XIV_-_Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Mus%C3%A9e_d%27Orsay_RF_2004_15.jpg
+court_2: Александр Литовченко. Иван Грозный показывает сокровища английскому послу Горсею. 1875. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Alexander_Litovchenko_-_Ivan_the_Terrible_Showing_Treasures_to_the_English_Ambassador_Jerome_Horsey.jpg
+council: Илья Репин. Торжественное заседание Государственного совета. 1903. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_Ceremonial_Sitting_of_the_State_Council_on_7_May_1901_Marking_the_Centenary_of_its_Foundation_-_Google_Art_Project.jpg
+council_2: Франческо Гварди. Передняя зала Большого совета во Дворце дожей. 1765–1768. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/438023
+council_3: Чезаре Маккари. Цицерон обличает Катилину. 1889. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png
+market: Роза Бонёр. Конная ярмарка. 1852–1855. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/435702
+market_2: Петрус ван Схендел. Сырный рынок в Роттердаме ночью. XIX век. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Petrus_van_Schendel_-_The_Kaasmarkt_in_Rotterdam.jpg
+market_3: Эдвин Лорд Уикс. Уличный рынок в Индии. 1880-е. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Weeks_Edwin_Lord_A_Street_Market_Scene_India_1887_Oil_On_Canvas.jpg
+merchants: Николай Рерих. Заморские гости. 1901. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Nicholas_Roerich,_Guests_from_Overseas.jpg
+ship: Иван Айвазовский. Вид Константинополя и Босфора. 1856. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Aivazovsky_-_View_of_Constantinople_and_the_Bosphorus.jpg
+ship_2: Уильям Тёрнер. Последний рейс корабля «Отважный». 1839. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg
+ship_3: Людольф Бакхёйзен. Морской вид с голландскими судами. XVII век. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Ludolf_Bakhuizen_-_Zeegezicht_met_Nederlandse_vlag_varende_driemaster.jpg
+storm: Иван Айвазовский. Девятый вал. 1850. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg
+temple: Джованни Паоло Панини. Интерьер Пантеона в Риме. около 1734. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini_-_Interior_of_the_Pantheon,_Rome_-_Google_Art_Project.jpg
+priest: Илья Репин. Крестный ход в Курской губернии. 1880–1883. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Kurskaya_korennaya.jpg
+peasants_3: Антуан Ленен. Крестьянская семья. 1640–1648. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/438779
+winter_3: Баренд Корнелис Куккук. Зимний пейзаж в Голландии. 1833. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/436826
+menu_3: Альберт Бирштадт. Скалистые горы, пик Лендера. 1863. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/10154
+load_1: Василий Верещагин. Апофеоз войны. 1871. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Vasily_Vereshchagin_-_%D0%90%D0%BF%D0%BE%D1%84%D0%B5%D0%BE%D0%B7_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B_-_Google_Art_Project.jpg
+load_3: Фредерик Эдвин Чёрч. Сердце Анд. 1859. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/10481
+portrait_ruler_2: неизвестный автор, римский Египет. Портрет мужчины с худым лицом (фаюмский портрет). 140–170. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/547858
+portrait_ruler_3: Жан-Леон Жером. Башибузук. 1868–1869. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/651837
+portrait_ruler_4: Антонис ван Дейк. Королева Генриетта Мария. 1636. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/438112
+portrait_ruler_5: Рембрандт. Человек в доспехах (Марс?). 1650-е. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/437416
+portrait_ruler_6: Томас Лоуренс. Джон Джулиус Ангерстейн. около 1816. Лицензия: CC0 (Met Open Access). https://www.metmuseum.org/art/collection/search/436852
+rocket: NASA. Старт «Сатурна-5» с кораблём «Аполлон-11». 1969. Лицензия: общественное достояние (NASA). https://images.nasa.gov/details/8909250
+moon: NASA, «Аполлон-17». Харрисон Шмитт у валуна в долине Таурус — Литтров. 1972. Лицензия: общественное достояние (NASA). https://images.nasa.gov/details/S73-22871
+mars_view: NASA, JPL-Caltech, MSSS. Геология Марса глазами марсохода «Кьюриосити». 2015. Лицензия: общественное достояние (NASA). https://images.nasa.gov/details/PIA19803
+earthrise: NASA, Уильям Андерс, «Аполлон-8». Восход Земли. 1968. Лицензия: общественное достояние (NASA). https://images.nasa.gov/details/as08-14-2383
+satellite: NASA, экипаж STS-125. Телескоп «Хаббл» после отделения от шаттла. 2009. Лицензия: общественное достояние (NASA). https://images.nasa.gov/details/s125e012033
+climate: NASA, экипаж МКС-53. Ураган «Ирма». 2017. Лицензия: общественное достояние (NASA). https://images.nasa.gov/details/iss053e002408
+computer: NASA (NACA), Исследовательский центр Лэнгли. Машинный зал с ЭВМ IBM 704. 1957. Лицензия: общественное достояние (NASA). https://images.nasa.gov/details/LRC-1957-B701_P-05391
+scholar: Джозеф Райт из Дерби. Философ, объясняющий модель Солнечной системы. около 1766. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Wright_of_Derby,_The_Orrery.jpg
+scholar_2: Ян Вермеер. Географ. 1669. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Geographer_-_Google_Art_Project.jpg
+scholar_3: Николай Богданов-Бельский. Устный счёт. В народной школе С. А. Рачинского. 1895. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Bogdanov-Belsky_Ustny_Schet_(Tretyakov).jpg
+library: Станислав Жуковский. Старая библиотека. 1916. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_%C5%BBukowski_-_Old_Library_-_MNK_II-b-138_-_National_Museum_in_Krak%C3%B3w.jpg
+philosopher: Жак-Луи Давид. Смерть Сократа. 1787. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg
+wedding: Константин Маковский. Боярский свадебный пир. 1883. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:A_Boyar_Wedding_Feast_(Konstantin_Makovsky,_1883)_Google_Cultural_Institute.jpg
+assassin: Жан-Леон Жером. Смерть Цезаря. 1859–1867. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Death_of_Caesar_-_Walters_37884.jpg
+envoys_2: Ганс Гольбейн Младший. Послы. 1533. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg
+treaty: Герард Терборх. Ратификация Мюнстерского договора. 1648. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Westfaelischer_Friede_in_Muenster_(Gerard_Terborch_1648).jpg
+peasants: Питер Брейгель Старший. Крестьянская свадьба. 1567. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Peasant_Wedding_-_Google_Art_Project_2.jpg
+peasants_2: Илья Репин. Бурлаки на Волге. 1870–1873. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_(1844-1930)_-_Volga_Boatmen_(1870-1873).jpg
+city_fire: неизвестный автор. Большой пожар в Лондоне, ворота Ладгейт. около 1670. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:The_Great_Fire_of_London,_with_Ludgate_and_Old_St._Paul%27s_-_Google_Art_Project.jpg
+factory: Филипп Якоб Лутербург. Коулбрукдейл ночью. 1801. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Philipp_Jakob_Loutherbourg_d._J._002.jpg
+factory_2: Герман Хейенброк. Литейный цех сталелитейного завода ДЕМКА в Утрехте. 1918–1920. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:HUA-35367-Interieur_van_de_smelterij_vormerij_van_de_Nederlandsche_Staalfabrieken_v_h_JM_de_Muinck_Keizer_NV_DEMKA_Havenweg_7_te_Utrecht_met_links_het_gieten_va.jpg
+factory_3: Герман Хейенброк. Отливка железа. около 1890. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Herman_Heijenbrock_-_The_casting_of_iron_in_blocks.jpg
+strike: Роберт Кёлер. Забастовка. 1886. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Robert_Koehler_-_Der_Streik_(1886).jpg
+railway: Уильям Тёрнер. Дождь, пар и скорость. 1844. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Rain_Steam_and_Speed_the_Great_Western_Railway.jpg
+laboratory: Джозеф Райт из Дерби. Опыт с птицей в воздушном насосе. 1768. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby,_1768.jpg
+laboratory_2: Давид Тенирс Младший. Алхимик. XVII век. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:David_Teniers_de_Jonge_-_Alchimist_(KMSKA).jpg
+laboratory_3: Альберт Эдельфельт. Луи Пастер. 1885. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg
+parade: Григорий Чернецов. Парад по случаю окончания военных действий в Царстве Польском на Царицыном лугу. 1833–1837. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Grigory_Chernetsov_-_Parade_Celebrating_the_End_of_Military_Action_in_the_Kingdom_of_Poland_on_Tsaritsa_Meadow_in_St_Petersburg_on_6_october_1831_-_Google_Art_Project.jpg
+trenches: Пол Нэш. Дорога на Менен. 1919. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:The_Menin_Road.jpg
+ruins: Томас Коул. Путь империи. Запустение. 1836. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Course_of_Empire_Desolation_1836.jpg
+siege_2: Томас Коул. Путь империи. Разрушение. 1836. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Course_of_Empire_Destruction_1836.jpg
+wolves: Альфред Веруш-Ковальский. Волки ночью. 1910. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Alfred_Wierusz-Kowalski_-_Wilki_w_nocy.jpg
+discovery: Диоскоро Пуэбла. Высадка Колумба в Америке. 1862. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Desembarco_de_Col%C3%B3n_de_Di%C3%B3scoro_Puebla.jpg
+gold_find: Чарльз Кристиан Нал, Фредерик Вендерот. Старатели в горах Сьерра-Невада. 1851–1852. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Charles_Christian_Nahl_-_Miners_in_the_Sierras_-_Google_Art_Project.jpg
+observatory: Донато Крети. Астрономические наблюдения. Юпитер. 1711. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Donato_Creti,_Le_osservazioni_astronomiche,_Giove,_1711_-FG.jpg
+migration_3: Сергей Иванов. В дороге. Смерть переселенца. 1889. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:S._V._Ivanov._On_the_road._Death_of_a_migrant._(1889)_v2.jpg
+winter_2: Хендрик Аверкамп. Сцена на льду у города. около 1615. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Hendrick_Avercamp_-_A_Scene_on_the_Ice_near_a_Town_-_WGA1075.jpg
+menu_1: Питер Брейгель Старший. Вавилонская башня. 1563. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg
+menu_4: Фредерик Эдвин Чёрч. Котопахи. 1855. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Cotopaxi_-_Google_Art_Project.jpg
+load_2: Альберт Бирштадт. В горах Сьерра-Невада, Калифорния. 1868. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Bierstadt_-_Among_the_Sierra_Nevada_Mountains_-_1868.jpg
+load_4: Каспар Давид Фридрих. Странник над морем тумана. около 1817. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+load_5: Иван Шишкин. Рожь. 1878. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Ivan_Shishkin_-_%D0%A0%D0%BE%D0%B6%D1%8C_-_Google_Art_Project.jpg
+load_6: Фредерик Эдвин Чёрч. Северное сияние. 1865. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project.jpg
+era_0: Виктор Васнецов. Каменный век. Вождь и племя (фрагмент фриза). 1882–1885. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Stone_age_by_Vasnetsov_01.jpg
+era_1: Эдвард Пойнтер. Израиль в Египте. 1867. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:1867_Edward_Poynter_-_Israel_in_Egypt.jpg
+era_2: Томас Коул. Путь империи. Расцвет. 1836. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg
+era_3: Карл Фридрих Шинкель. Готический собор у воды. 1813. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Karl_Friedrich_Schinkel_Gotischer_Dom_am_Wasser.tif
+era_4: Иван Айвазовский. Отплытие Колумба из Палоса. 1892. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Aivazovsky_Ivan_Konstantinovic_-_Colon_Sortint_de_Palos.jpg
+era_6: Говард Холлем, Управление военной информации США. Работница авиационного завода Consolidated. 1942. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:WomanFactory1940s_(cropped).jpg
+menu_2: Томас Коул. Путь империи. Аркадия. 1834. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Course_of_Empire_The_Arcadian_or_Pastoral_State_1836.jpg
+portrait_ruler_1: Виктор Васнецов. Каменный век. Вождь племени (фрагмент фриза). 1882–1885. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Stone_age_by_Vasnetsov_01.jpg
+harvest_2: Григорий Мясоедов. Страдная пора. Косцы. 1887. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Grigorij_Grigorjewitsch_Mjassojedow_003.jpg
+revolt_2: неизвестный автор. Взятие Бастилии. конец XVIII века. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg
+court_3: Андрей Рябушкин. Сидение царя Михаила Фёдоровича с боярами. 1893. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Tsar_boyar_duma.jpg
+envoys_3: Рикардо Балака. Колумб перед испанскими монархами. 1874. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Christopher_Columbus_before_Spanish_Monarchs_return_from_First_Voyage_by_Ricardo_Balaca_1874.png
+nuclear_test: Министерство обороны США. Испытание «Бейкер», атолл Бикини. 1946. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Operation_Crossroads_Baker_Edit.jpg
+flood: Джон Мартин. Потоп. 1834. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Deluge_-_Google_Art_Project.jpg
+funeral: Гюстав Курбе. Похороны в Орнане. 1849–1850. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg
+child_ruler: Джон Эверетт Милле. Принцы в Тауэре. 1878. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:The_Princes_in_the_Tower_by_John_Everett_Millais_(1878).png
+envoys: Жан-Леон Жером. Приём сиамских послов в Фонтенбло. 1864. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Reception_of_Siamese_Ambassadors_by_Napoleon_III_1861_Gerome.png
+election: Джордж Калеб Бингем. Выборы в округе (раскрашенная гравюра). 1854. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:The_County_Election_by_George_Caleb_Bingham,_1854,_engraving.jpg
+comet: Эдмунд Вайс (атлас). Комета Донати над Парижем в 1858 году. 1888. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:CometDonati.jpg
+migration: Альберт Бирштадт. Переселенцы на равнинах (Орегонская тропа). 1869. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Emigrants_Crossing_the_Plains,_or_The_Oregon_Trail_(Albert_Bierstadt),_1869.jpg
+victory: Лионель Руайе. Верцингеторикс бросает оружие к ногам Цезаря. 1899. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg
+defeat: Петер фон Гесс. Переправа через Березину. 1844. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Crossing_the_Berezina_River,_by_Peter_von_Hess.jpg
+winter: Питер Брейгель Старший. Охотники на снегу. 1565. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+fire: Алексей Денисов-Уральский. Лесной пожар. 1897. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:1897_Denisov-Uralsky_Waldbrand_anagoria.JPG
+migration_2: Жан-Леон Жером. Уход из оазиса. 1880-е. Лицензия: CC0 (Cleveland Museum of Art Open Access). https://clevelandart.org/art/1977.126
+drought: Артур Ротстейн, Управление по защите фермерских хозяйств США. Фермер с сыновьями в пыльную бурю, Оклахома. 1936. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma3.jpg
+mine: Херри мет де Блес. Пейзаж с плавильней и рудником. около 1540. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Herri_met_de_Bles_-_Krajina_s_hut%C3%AD,_kol.1540,_O_68.png
+
+ТЕКСТУРЫ ЗЕМЛИ, БУМАГИ, ДЕРЕВА И СУКНА
+
+Лицензия CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/. Мы выровняли яркость и цвет.
+
+grass: ambientCG, Grass004. https://ambientcg.com/a/Grass004
+dry_grass: Poly Haven, withered_grass. https://polyhaven.com/a/withered_grass
+forest: Poly Haven, forest_leaves_02. https://polyhaven.com/a/forest_leaves_02
+sand: ambientCG, Ground098. https://ambientcg.com/a/Ground098
+rock: ambientCG, Rock030. https://ambientcg.com/a/Rock030
+scree: Poly Haven, gray_rocks. https://polyhaven.com/a/gray_rocks
+snow: ambientCG, Snow010A. https://ambientcg.com/a/Snow010A
+mud: Poly Haven, brown_mud_03. https://polyhaven.com/a/brown_mud_03
+field: Poly Haven, farm_soil. https://polyhaven.com/a/farm_soil. Борозды добавлены нами.
+beach: ambientCG, Ground079L. https://ambientcg.com/a/Ground079L
+paper: ambientCG, Paper006. https://ambientcg.com/a/Paper006. Складки взяты из Paper003 и Paper005.
+wood: Poly Haven, dark_wood. https://polyhaven.com/a/dark_wood
+cloth: Poly Haven, caban. https://polyhaven.com/a/caban. Перекрашено.
+
+ТЕКСТУРЫ РЕЛЬЕФА
+
+Лицензия у каждой CC0 1.0. Файлы .bc в папке assets/ground сделаны из этих материалов.
+
+grass_a.bc, grass_n.bc: Grass004. https://ambientcg.com/view?id=Grass004
+dry_grass_a.bc, dry_grass_n.bc: withered_grass. https://polyhaven.com/a/withered_grass
+forest_a.bc, forest_n.bc: forest_leaves_02. https://polyhaven.com/a/forest_leaves_02
+sand_a.bc, sand_n.bc: aerial_beach_01. https://polyhaven.com/a/aerial_beach_01
+rock_a.bc, rock_n.bc: aerial_rocks_02. https://polyhaven.com/a/aerial_rocks_02
+scree_a.bc, scree_n.bc: gray_rocks. https://polyhaven.com/a/gray_rocks
+snow_a.bc, snow_n.bc: snow_02. https://polyhaven.com/a/snow_02
+mud_a.bc, mud_n.bc: brown_mud_03. https://polyhaven.com/a/brown_mud_03
+beach_a.bc, beach_n.bc: coast_sand_01. https://polyhaven.com/a/coast_sand_01
+field_a.bc, field_n.bc: farm_soil. https://polyhaven.com/a/farm_soil
+cliff_a.bc, cliff_n.bc: rock_face_03. https://polyhaven.com/a/rock_face_03
+meadow_a.bc, meadow_n.bc: aerial_grass_rock. https://polyhaven.com/a/aerial_grass_rock
+heath_a.bc, heath_n.bc: rocky_terrain_02. https://polyhaven.com/a/rocky_terrain_02
+cracked_a.bc, cracked_n.bc: mud_cracked_dry_03. https://polyhaven.com/a/mud_cracked_dry_03
+cobble_a.bc, cobble_n.bc: cobblestone_floor_04. https://polyhaven.com/a/cobblestone_floor_04
+asphalt_a.bc, asphalt_n.bc: asphalt_02. https://polyhaven.com/a/asphalt_02
+pebbles_a.bc, pebbles_n.bc: ganges_river_pebbles. https://polyhaven.com/a/ganges_river_pebbles
+moss_a.bc, moss_n.bc: forrest_ground_01. https://polyhaven.com/a/forrest_ground_01
+
+ШРИФТЫ
+
+Лицензия SIL Open Font License 1.1, полные тексты лежат в папке assets/fonts. Источник: https://github.com/google/fonts.
+
+title.ttf: Forum. Денис Машаров. OFL-Forum.txt
+serif.ttf, italic.ttf: Alegreya. Juan Pablo del Peral, Huerta Tipográfica. OFL-Alegreya.txt
+body.ttf, body_bold.ttf: Alegreya Sans. Juan Pablo del Peral, Huerta Tipográfica. OFL-AlegreyaSans.txt
+
+Мы изменили шрифты и поэтому переименовали их внутри файлов (Vehi Title, Vehi Serif, Vehi Sans): цифры в Alegreya стали одной высоты и ширины, в Forum добавлен знак минуса.
+
+
+ЗВУКИ
+
+Звуки интерфейса, строек и сражений сделаны для этой игры.
+
+
+## Музыка
+
+Это настоящие записи живых исполнителей. Они лежат в папке assets/audio/music, а подробный список с источниками есть там же, в файле index.tsv. И сами произведения, и их записи свободны для любого использования: они перешли в общественное достояние или выпущены по лицензии CC0. Мы обрезали тишину и аплодисменты, местами взяли фрагмент, сблизили тихие и громкие места и выровняли громкость.
+
+menu_01: Александр Бородин. В Средней Азии. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Borodin_-_In_the_Steppes_of_Central_Asia_(Musopen_Symphony).flac
+menu_02: Эдвард Григ. Пер Гюнт, сюита № 1: Утро. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_I._Morning_Mood_(Musopen_Symphony).flac
+menu_03: Феликс Мендельсон. Гебриды (фрагмент). Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+stone_01: Томас Парк (Mister Vapor). A Movement of Air, краткая версия (фрагмент). Томас Парк, флейты и пан-флейта. Лицензия: общественное достояние. https://archive.org/details/A_Movement_Of_Air
+stone_02: Томас Парк (Mister Vapor). A Movement of Air (фрагмент). Томас Парк, флейты и пан-флейта. Лицензия: общественное достояние. https://archive.org/details/A_Movement_Of_Air
+stone_04: Томас Парк (Mystified). Presence (фрагмент 1). Томас Парк, диджериду, флейта, тромбон. Лицензия: общественное достояние. https://archive.org/details/Presence
+stone_05: Томас Парк (Mystified). Presence (фрагмент 2). Томас Парк, диджериду, флейта, тромбон. Лицензия: общественное достояние. https://archive.org/details/Presence
+stone_06: Томас Парк. A Prayer to Summon Rain (фрагмент 1). Томас Парк, поющие чаши, рамочные барабаны, басовая флейта. Лицензия: общественное достояние. https://archive.org/details/aprayertosummonrain
+stone_07: Томас Парк. A Prayer to Summon Rain (фрагмент 2). Томас Парк, поющие чаши, рамочные барабаны, басовая флейта. Лицензия: общественное достояние. https://archive.org/details/aprayertosummonrain
+antique_01: Клод Дебюсси. Священный танец. Камерный оркестр морской пехоты США, Карен Гримси, арфа. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Danse_Sacr%C3%A9e.ogg
+antique_02: Эрик Сати. Гимнопедии № 1 и № 3. Teknopazzo, фортепиано. Лицензия: CC0. https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1..ogg; https://commons.wikimedia.org/wiki/File:Gymnop%C3%A9die_no.3.ogg
+antique_03: Янси Хадсон. Медитация с колоколами на реке Суонни (фрагмент). Янси Хадсон, кованые чаши-колокола. Лицензия: CC0. https://archive.org/details/bells-meditation-usher-landing-suwannee-river-chiefland-fl-11-11
+antique_04: Иоганн Себастьян Бах. Сюита BWV 997: Прелюдия. Стив Гиббс, гитара. Лицензия: CC0. https://archive.org/details/SteveGibbs-22Diferencias-AL070
+antique_05: Томас Парк. As the Tide Recedes. Томас Парк, колокола, флейта, труба. Лицензия: общественное достояние. https://archive.org/details/tin-and-winds-by-the-sea-of-san-sebastian
+antique_06: Клод Дебюсси. Мирской танец. Камерный оркестр морской пехоты США, Карен Гримси, арфа. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Danse_Profane.ogg
+medieval_01: Григорианский хорал. Puer natus est; Rorate; Veni Sancte Spiritus; Victimae paschali. Membeth, голос. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Puer.natus.est.ogg; https://commons.wikimedia.org/wiki/File:Rorate.ogg; https://commons.wikimedia.org/wiki/File:Veni.sancte.spiritus.ogg; https://commons.wikimedia.org/wiki/File:Ostersequenz.ogg
+medieval_02: Отторино Респиги по лютневым пьесам XVI века. Старинные арии и танцы, сюита № 1: Пассамеццо и маскарада. Оркестр морской пехоты США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Passo_mezzo_e_mascherada.ogg
+medieval_03: Луис де Нарваэс. Paseábase el rey moro. Стив Гиббс, гитара. Лицензия: CC0. https://archive.org/details/SteveGibbs-22Diferencias-AL070
+medieval_04: Луис де Нарваэс. Вариации на O gloriosa domina. Стив Гиббс, гитара. Лицензия: CC0. https://archive.org/details/SteveGibbs-22Diferencias-AL070
+medieval_05: Луис де Нарваэс. Si tantos halcones; Baxa de contrapunto. Стив Гиббс, гитара. Лицензия: CC0. https://archive.org/details/SteveGibbs-22Diferencias-AL070
+medieval_06: Отторино Респиги по Симоне Молинаро. Старинные арии и танцы, сюита № 1: Балетто «Граф Орландо». Оркестр морской пехоты США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Balletto_detto_Il_conte_Orlando.ogg
+medieval_07: Школа Нотр-Дам; Кантиги Святой Марии. Breves dies hominis; Santa Maria, strela do dia. Makemi, голоса. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Breves_dies_hominis.ogg; https://commons.wikimedia.org/wiki/File:Santa_Maria.ogg
+discovery_01: Йозеф Гайдн. Квартет соч. 64 № 5 «Жаворонок»: I. Струнный квартет Musopen. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Haydn_-_String_Quartet,_Op._64_No._5_in_D_major_%27The_Lark%27_-_I._Allegro_moderato_(Musopen_String_Quartet).flac
+discovery_02: Йозеф Гайдн. Квартет соч. 64 № 5 «Жаворонок»: II. Струнный квартет Musopen. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Haydn_-_String_Quartet,_Op._64_No._5_in_D_major_%27The_Lark%27_-_II._Adagio._Cantabile_(Musopen_String_Quartet).flac
+discovery_03: Людвиг ван Бетховен. Квартет № 6, соч. 18: II. Струнный квартет Musopen. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Beethoven_-_String_Quartet_No._6_in_B_flat_major,_Op._18_No._6_-_II._Adagio,_ma_non_troppo_(Musopen_String_Quartet).flac
+discovery_04: Вольфганг Амадей Моцарт. Квартет № 15, K. 421: II. Струнный квартет Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+discovery_05: Вольфганг Амадей Моцарт. Симфония № 40: II. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+discovery_06: Вольфганг Амадей Моцарт. Волшебная флейта: увертюра. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+discovery_07: Иоганн Себастьян Бах. Оркестровая сюита № 3: Ария. Струнный оркестр ВВС США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Air_-_Air_Force_Strings_-_United_States_Air_Force_Band.mp3
+discovery_08: Вольфганг Амадей Моцарт. Серенада № 10 «Гран партита»: V. Романс. Оркестр морской пехоты США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Mozart%27s_Serenade_No._10_%22Grand_Partita%22_-_V._Romance._Adagio_-_United_States_Marine_Band.mp3
+discovery_09: Иоганн Себастьян Бах. Сюита BWV 997: Жига и дубль. Стив Гиббс, гитара. Лицензия: CC0. https://archive.org/details/SteveGibbs-22Diferencias-AL070
+industry_01: Иоганнес Брамс. Симфония № 1: II. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Brahms_-_Symphony_No._1_in_C_minor,_Op._68_-_II._Andante_sostenuto_(Musopen_Symphony).flac
+industry_02: Иоганнес Брамс. Симфония № 3: III. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Brahms_-_Symphony_No._3_in_F_major,_Op._90_-_III._Poco_allegretto_(Musopen_Symphony).flac
+industry_03: Александр Бородин. Квартет № 2: III. Ноктюрн. Струнный квартет Musopen. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Borodin_-_String_Quartet_No._2_in_D_major_-_III._Notturno._Andante_(Musopen_String_Quartet).flac
+industry_04: Антонин Дворжак. Квартет № 12 «Американский»: II. Струнный квартет Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+industry_05: Бедржих Сметана. Влтава (фрагмент). Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+industry_06: Франц Шуберт. Соната ля мажор, D. 664: II. Пол Питман, фортепиано. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+industry_07: Фридерик Шопен. Ноктюрн соч. 27 № 2. Фрэнк Леви, фортепиано. Лицензия: CC0. https://archive.org/details/musopen-chopin
+modern_01: Морис Равель. Интродукция и аллегро (фрагмент). Солисты Оркестра морской пехоты США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:US_Marine_Band_Introduction_and_Allegro_(Ravel).opus
+modern_02: Клод Дебюсси. Море: II. Игра волн. Оркестр ВВС США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:La_mer_-_II._Jeux_de_vagues_-_Concert_Band_-_United_States_Air_Force_Band.mp3
+modern_03: Морис Равель. Струнный квартет: II. Струнный квартет Оркестра армии США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Ravel_-_String_Quartet,_mvt_2_-_US_Army_Band.ogg
+modern_04: Густав Холст. Сюита № 1 для духового оркестра: Чакона. Оркестр морской пехоты США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Holst_First_Suite_Chaconne.ogg
+modern_05: Энрике Гранадос. Гойески: Интермеццо. Оркестр морской пехоты США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Intermezzo_from_Goyescas_-_U.S._Marine_Band.ogg
+modern_06: Клод Дебюсси. Море: I. От зари до полудня на море. Оркестр ВВС США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:La_mer_-_I._De_l%27aube_%C3%A0_midi_sur_la_mer_-_Concert_Band_-_United_States_Air_Force_Band.mp3
+modern_07: Эдуард Элгар. Серенада для струнных: Ларгетто. Струнный оркестр армии США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Serenade_for_Strings_-mvt-1-_Elgar.ogg
+space_01: Иоганн Себастьян Бах. Гольдберг-вариации: Ария. Кимико Исидзака, фортепиано. Лицензия: CC0. https://archive.org/details/musopen-dvd
+space_02: Томас Парк (Mister Vapor). Our Galaxy's Hazy Glow (фрагмент 1). Томас Парк. Лицензия: общественное достояние. https://archive.org/details/Slipping_The_Bonds_Of_Gravity
+space_03: La Luna e Le Stelle. The Milky Way Suite: часть 3. La Luna e Le Stelle: Майкл Хьюитсон, Пол Оуэн, Джон Макгоуэн. Лицензия: CC0. https://archive.org/details/TheMilkyWaySuite_4
+space_04: La Luna e Le Stelle. The Milky Way Suite: часть 1. La Luna e Le Stelle: Майкл Хьюитсон, Пол Оуэн, Джон Макгоуэн. Лицензия: CC0. https://archive.org/details/TheMilkyWaySuite_4
+space_05: Иоганн Себастьян Бах. Гольдберг-вариации: вариация 25. Кимико Исидзака, фортепиано. Лицензия: CC0. https://archive.org/details/musopen-dvd
+space_06: La Luna e Le Stelle. Ascension to Eternity: часть 1. La Luna e Le Stelle: Майкл Хьюитсон, Пол Оуэн, Джон Макгоуэн. Лицензия: CC0. https://archive.org/details/TheMilkyWaySuite_4
+space_07: La Luna e Le Stelle. Ascension to Eternity: часть 2. La Luna e Le Stelle: Майкл Хьюитсон, Пол Оуэн, Джон Макгоуэн. Лицензия: CC0. https://archive.org/details/TheMilkyWaySuite_4
+war_01: Людвиг ван Бетховен. Кориолан, увертюра. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+war_02: Людвиг ван Бетховен. Эгмонт, увертюра. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+war_03: Эдвард Григ. Пер Гюнт, сюита № 1: В пещере горного короля. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+war_04: Иоганнес Брамс. Симфония № 1: I (фрагмент). Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+war_05: Феликс Мендельсон. Квартет № 6: I. Струнный квартет Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+war_06: Пётр Чайковский. Симфония № 6: I (фрагмент). Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+war_07: Вольфганг Амадей Моцарт. Симфония № 40: I. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+peace_sad_01: Эдвард Григ. Пер Гюнт, сюита № 1: Смерть Озе. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+peace_sad_02: Людвиг ван Бетховен. Симфония № 3 «Героическая»: II. Похоронный марш (фрагмент). Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+peace_sad_03: Пётр Чайковский. Симфония № 6: IV (фрагмент). Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+peace_sad_04: Йозеф Сук. Медитация на хорал «Святой Вацлав». Струнный квартет Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+peace_sad_05: Фридерик Шопен. Ноктюрн соч. 48 № 1. Люк Фолкнер, фортепиано. Лицензия: CC0. https://archive.org/details/musopen-chopin
+feast_01: Вольфганг Амадей Моцарт. Свадьба Фигаро: увертюра. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+feast_02: Феликс Мендельсон. Симфония № 4 «Итальянская»: I. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+feast_03: Отторино Респиги по Винченцо Галилеи. Старинные арии и танцы, сюита № 1: Гальярда. Оркестр морской пехоты США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Gagliarda.ogg
+feast_04: Феликс Мендельсон. Симфония № 4 «Итальянская»: IV. Сальтарелло. Симфонический оркестр Musopen. Лицензия: общественное достояние. https://archive.org/details/musopen-dvd
+feast_05: Георг Фридрих Гендель. Музыка на воде: Хорнпайп. Камерный оркестр морской пехоты США. Лицензия: общественное достояние. https://commons.wikimedia.org/wiki/File:Handel%27s_Water_Music_-_12._Alla_hornpipe_-_Chamber_Orchestra_-_United_States_Marine_Band.opus
+
+Звуки природы, города и далёкого боя лежат в папке assets/audio/real. Это полевые записи из проекта radio aporee, авторы передали их в общественное достояние. Мы сделали из них бесшовные петли.
+
+amb_forest: Maciej Janasik. Весенний лес в заповеднике Гогулец, Польша. Лицензия: Public Domain Mark. https://archive.org/details/aporee_45242_51389
+amb_sea: Felix Blume. Морские волны, Чили. Лицензия: Public Domain Mark. https://archive.org/details/aporee_37577_43022
+amb_city: Frank Schulte, крытый рынок в Тунисе; Mika Ladoue, рынок в Ла-Марсе, Тунис. Несколько мест записи наложены друг на друга, чтобы нельзя было разобрать слова. Лицензия: Public Domain Mark. https://archive.org/details/aporee_13503_15755; https://archive.org/details/aporee_16472_19092
+amb_wind: djake. Вой ветра, Корнуолл. Лицензия: Public Domain Mark. https://archive.org/details/aporee_30717_35328
+amb_steppe: Felix Blume. Птицы и ветер в прерии Толлграсс, Оклахома. Лицензия: Public Domain Mark. https://archive.org/details/aporee_38588_44101; https://archive.org/details/aporee_38613_44126
+amb_night: ryan urban. Ночь в парке Педерналес, Техас. Лицензия: Public Domain Mark. https://archive.org/details/aporee_14586_16980
+amb_battle: Michał Biedziuk. Реконструкция наполеоновской битвы, Лидзбарк-Варминьский, Польша. Звук отдалён и приглушён нами. Лицензия: Public Domain Mark. https://archive.org/details/aporee_23470_27287
+amb_rain: thore.siebrands. Лёгкий дождь в лесу, Киль. Лицензия: Public Domain Mark. https://archive.org/details/aporee_43527_49569
+
+Портреты
+
+Папка assets/portraits. Все изображения находятся в общественном достоянии или выпущены под CC0; статус проверен по данным самого источника. Мы кадрировали их и привели к общему тону, лица не меняли. Музеи не участвовали в создании игры и не одобряли её. Подпись к каждому файлу, адрес и лицензия записаны в assets/portraits/index.tsv.
+
+Метрополитен-музей, Нью-Йорк (Open Access, CC0).
+A. Chauffy: [Man, Morocco], 1850s–80s (d_i_m_a_04).
+Abu`l Hasan Ghaffari, known as Sani' al-Mulk: Portrait of Farrukh Khan Amin al-Dawla Kashi, mid-19th century (d_i_m_o_00).
+Akan artist: Female ntiri (memorial head), 17th century (?) (u_r_f_a_03); Nsodie (memorial head) of a queen mother, Late 18th–19th century (u_r_f_o_00); Nsodie (memorial head), 17th–mid-18th century (u_r_m_a_03).
+Anders Zorn: Mrs. John Crosby Brown (Mary Elizabeth Adams, 1842–1918), ca. 1900 (w_c_f_o_00).
+Andrew Robertson: Portrait of a Man, 1828 (w_i_m_y_02).
+Anne Louis Girodet-Trioson: Study for "Portrait of an Indian", ca. 1807 (s_i_m_y_00).
+Antonello da Messina (Antonello di Giovanni d'Antonio): Portrait of a Young Man, ca. 1470 (w_m_m_y_01).
+Augustus Frederick Sherman: [Chinese Woman, Ellis Island, New York], 1905–1917, printed later (e_c_f_y_03).
+Benjamin West: Sarah Ursula Rose, 1756 (w_r_f_y_01).
+Biagio d'Antonio: Portrait of a Young Man, probably ca. 1470 (w_m_m_y_02).
+Camille Corot: Portrait of a Child, ca. 1835 (w_i_m_c_00).
+Colima artist(s): Standard Bearer, 200 BCE–300 CE (u_a_m_a_01).
+Corneille de Lyon: Portrait of a Man with His Hand on His Chest, ca. 1540–45 (w_r_m_a_01).
+Edgar Degas: The Old Italian Woman, 1857 (w_m_f_o_02).
+Franz Antoine: [Portrait of an Elderly Woman], 1850s–60s (w_i_f_o_03).
+François-Auguste Biard: Bust-Length Study of a Man, 1848 (u_i_m_a_02).
+Frederick Gutekunst: [Girl in Walking Costume with Hat and Muff], 1890s (w_i_f_c_03).
+Gustave Courbet: Portrait of a Woman, Called Héloïse Abélard (w_i_f_o_01).
+Hans Memling: Young Woman with a Pink, ca. 1485–90 (w_m_f_y_03); Portrait of an Old Man, ca. 1475 (w_m_m_o_02).
+Henry Benbridge: Portrait of a Gentleman, ca. 1770–72 (w_r_m_a_00).
+Horace Vernet: Portrait of a "Mamelouk", 1810 (d_i_m_y_01).
+Jacometto (Jacometto Veneziano): Portrait of a Woman (possibly Daria Querini); Orpheus and Charon, ca. 1485–95 (w_m_f_a_02).
+Jama-Coaque artist: Standing figure, 240 BCE–450 CE (u_a_f_a_00).
+Jean Antoine Houdon: Louise Brongniart, 1779, after a portrait of 1777 (w_r_m_c_00).
+Jean-Baptiste Jacques Augustin: Portrait of a Woman with Tapestry Work (w_i_f_a_02).
+Jiang Jun: Portrait of a Lady, 19th century (e_i_f_y_00).
+Jiang Yun: Portrait of a Man, 19th century (e_i_m_a_01).
+John H. Fitzgibbon: Kno-Shr, Kansas Chief, 1853 (u_i_m_a_03).
+John Singleton Copley: Mrs. John Winthrop, 1773 (w_r_f_a_00); Midshipman Augustus Brine, 1782 (w_r_m_c_01).
+John Wollaston: Cadwallader Colden, 1749–52 (w_r_m_o_00).
+Joseph Bordes: Portrait of a Man, ca. 1810 (w_i_m_a_01).
+Joshua Johnson: Edward and Sarah Rutter, ca. 1805 (w_r_m_c_02).
+Lorenzo di Credi (Lorenzo d'Andrea d'Oderigo): Portrait of a Young Woman, ca. 1490–1500 (w_m_f_y_02).
+Louis Léopold Boilly: Portrait of a Boy, ca. 1805 (w_i_m_c_01).
+Mather Brown: Portrait of a Young Woman, 1801 (w_r_f_y_00).
+Moche artist(s): Bottle with portrait head, 500–800 CE (u_m_m_a_00, u_m_m_y_02).
+Muhammadi of Herat: Portrait of a Lady Holding a Flower, 1565–75 (d_r_f_y_01).
+Nasca artist(s): Bottle with female figure, 400–600 CE (u_a_f_y_01).
+Netherlandish Painter: Portrait of a Man in a Chaperon (w_m_m_a_03).
+Netherlandish or French: Portrait of a Woman, ca. 1470–80 (w_m_f_a_03).
+Oscar Gustav Rejlander: [Man with Helmet], 1858 (w_i_m_a_03); Study of a Head, 1857 (w_i_m_o_02).
+Petrus Christus: Portrait of a Carthusian, 1446 (w_m_m_a_02).
+Raimund von Stillfried: [Woman from Canton], 1870s (e_i_f_a_00); [Portrait of an Old Chinese Woman], 1870s (e_i_f_o_00); Fille de Sootchow (Suzhou Girl), 1870s (e_i_f_y_02).
+Ralph Earl: Esther Boardman, 1789 (w_r_f_a_01); Master Rees Goring Thomas, ca. 1783–84 (w_r_m_y_00).
+Rembrandt Peale: Michael Angelo and Emma Clara Peale, ca. 1826 (w_i_f_c_02).
+Robert Field: Portrait of a Lady, ca. 1800 (w_r_f_o_00).
+Ruan Zude: Portrait of the wife of Yizhai, datable to 1561 or 1620 (e_r_f_o_00); Portrait of the artist’s great-granduncle Yizhai at the age of eighty-five, dated 1561 or 1621 (e_r_m_o_00).
+Samuel Daniell: Portrait of a Sri Lankan Tamil, 1806–1807 (s_i_m_a_00).
+Sir Henry Raeburn: Lady Maitland (Catherine Connor, died 1865) (w_i_m_y_03).
+Southworth and Hawes: [Unidentified Man Wearing Turban], 1851–52 (d_i_m_a_03); [Elderly Woman in Black Cape and Bonnet with Mourning Crape], ca. 1850 (w_i_f_o_02); [Unidentified Boy in Dark Suit], ca. 1850 (w_i_m_c_03).
+Suzuki Shin'ichi: [Young Japanese Woman], 1870s (e_i_f_y_04).
+Tolita-Tumaco artist(s): Seated elder, 200 BCE–300 CE (u_a_m_o_00).
+William James Müller: Study of a Man, Bust-Length, in Moorish Costume, ca. 1841–45 (d_i_m_a_02).
+William Johnston: Mrs. Jacob Hurd and Child, ca. 1762 (w_r_f_c_00).
+Yahya Ghaffari: A Portrait of a Statesman, dated 1294 AH/1877 CE (d_i_m_a_01).
+Ìgbèsànmwà (ivory- and wood- carving guild) artists: Pendant mask of Ìyọ́bà Idià, 16th century (u_r_f_a_02).
+Ìgùn Ẹ́rọ̀nwwọ̀n (brass-casting guild) artists: Ùhúnmwèlaò (head of an ọ́bà), Mid-16th–late 17th century (u_r_m_a_02).
+Неизвестные авторы: Funerary relief, ca. 50–150 (d_a_f_a_00); Funerary relief, ca. 150–200 (d_a_f_a_01, d_a_m_a_02, d_a_m_y_01); Portrait of an elderly lady with a gold wreath, 100–125 CE (d_a_f_o_00); Funerary relief, ca. 148 (d_a_f_o_01); Portrait of a young woman in red, 90–120 CE (d_a_f_y_00); Portrait of a young woman with a gilded wreath, 120–140 CE (d_a_f_y_01); Mummy Mask of a Woman, 60–70 CE (d_a_f_y_02); Portrait of a thin-faced, bearded man, 160–180 CE (d_a_m_a_00); Portrait of a man with a mole on his nose, 130–150 CE (d_a_m_a_01); Portrait of the Boy Eutyches, 100–150 CE (d_a_m_c_00); Funerary relief, ca. 200–273 (d_a_m_o_00); Elderly Man Flanked by Egyptian Gods, ca. 250 CE (d_a_m_o_01); Head of a Man with a Shaved Head, ca. 1802–1650 BC (d_a_m_o_02); Portrait of a Youth with a Surgical Cut in one Eye, 190–210 CE (d_a_m_y_00); Funerary relief, ca. 125–150 (d_a_m_y_02); Portrait of a Courtier or Politician, second half 19th century (d_i_m_a_00); [Eastern Man with White Beard, Standing], 1860s (d_i_m_o_01); Young Man Holding a Goblet, early 19th century (d_i_m_y_00); Portrait of a Nobleman, second half 19th century (d_i_m_y_02); Tabula (Square) with the Head of Spring, 5th–7th century (d_m_f_y_00); Head from a Figure with a Beaded Headdress, 12th–early 13th century (d_m_f_y_01); Standing Figure with Jeweled Headdress, 12th–early 13th century (d_m_m_a_00); Head of a Figurine with an Elaborate Headdress, 12th–13th century (d_m_m_y_00); Portrait of a Girl in a Round Pendant, late 18th–early 19th century (d_r_f_y_00); Lady with a Turkish Headdress (hotos), mid-17th century (d_r_f_y_02); Sketch for a Portrait, 17th century (d_r_m_o_00); Portrait of a Couple in a Round Pendant, late 18th century (d_r_m_y_00); Portrait of a Prince in Italianate Landscape, early 19th century (d_r_m_y_01); Haniwa (Clay Sculpture) of a Female Shrine Attendant, 6th century (e_a_f_y_00); Head of an attendant bodhisattva, ca. 565–75 (e_a_f_y_01); Head of a Warrior Clay Tomb Sculpture (Haniwa), 6th century (e_a_m_a_00); Head of a Male Haniwa Figure (e_a_m_y_00); [Young Woman with Earrings], 1870s (e_i_f_y_01); Shin, A Well-known Tea House Girl in Yokohama, 1870s (e_i_f_y_03); Collection of Paintings showing Military Officials (e_i_m_a_02); Head of Attendant, 11th–12th century (e_m_f_a_00); Seated court lady, 8th century (e_m_f_a_01); Standing court lady, 8th century (e_m_f_y_00); Female attendant, mid-7th century (e_m_f_y_01); Portrait of a Zen Master, 15th century (e_m_m_a_01); Head of a Luohan, 8th–9th century (e_m_m_o_01); Male attendant, 7th century (e_m_m_y_00); Portrait of a Lady, late 16th–early 17th century (e_r_f_a_00); Portrait of a Gentleman, 16th or 17th century (e_r_m_a_00); Portrait of a Warrior, late 16th century (e_r_m_a_01); Portrait of a Manchu Official, 17th or 18th century (e_r_m_o_01); Head of a Female Deity, ca. 3rd–4th century (s_a_f_a_00); Head of a Female Figure, 4th–5th century (s_a_f_y_00); Head of a Female Figure, 3rd–4th century (s_a_f_y_01); Head of a Male Figure, 6th century (s_a_m_a_00); Head of a Bodhisattva, 3rd–4th century (s_a_m_a_01); Head of a Youthful Male, 4th–5th century (s_a_m_y_00); Head of a Male, 4th century (s_a_m_y_01); Javanese Child, 1860s–70s (s_i_f_c_00); Head of a Female Figure, 6th–7th century (s_m_f_y_00); Head of a Male Figure, 6th–7th century (s_m_m_a_00, s_m_m_o_00); Head of a Deity(?), 12th–13th century (s_m_m_a_01); Head of a Male Deity, second half of the 9th century (s_m_m_y_00); Portrait of a Sufi, first quarter 17th century (s_r_m_a_00); Portrait of a Muslim Saint, late 17th century (s_r_m_o_00); Standing Female Figure, 1st century (u_a_f_a_01); Female Figure, 500 BCE–250 CE (u_a_f_y_00); Female Figure, 2nd century BCE–3rd century CE (u_a_f_y_02); Figure Bottle, 3rd–5th century (u_a_m_a_00, u_a_m_y_00); Bottle, Seated Figure, 2nd–5th century (u_a_m_a_02); Bottle, Sleeping Figure, 4th–6th century (u_a_m_y_01); [Portrait of a Youth], 1850–60s (u_i_m_c_03); Ceramic Head with Elaborate Headdress, 6th–9th century (u_m_f_a_00); Head, Fragment, 6th–9th century (u_m_f_y_00); Head Lime Container, 6th–9th century (u_m_m_a_01); Face Mask Ornament, 6th–7th century (u_m_m_a_02); Bottle, Head, 3rd–7th century (u_m_m_y_00); Face from Bottle, 6th–10th century (u_m_m_y_01); Limestone head of a veiled female votary, 1st half of 2nd century BCE (w_a_f_a_00); Portrait head of a woman, ca. 80–100 CE (w_a_f_a_01); Marble portrait bust of a woman, ca. 193–211 CE (w_a_f_a_02); Marble portrait bust of a woman, ca. 155–165 CE (w_a_f_a_03); Marble portrait head of a woman, early 3rd century CE (w_a_f_o_00); Marble pediment of a funerary altar, ca. 120–130 CE (w_a_f_o_01); Terracotta female head, 3rd–2nd century BCE (w_a_f_y_00); Terracotta head of a woman wearing a stephane, ca. 400–310 BCE (w_a_f_y_01); Head, Possibly of Empress Flaccilla, ca. 380–390 (w_a_f_y_03); Marble portrait bust of a man, mid–3rd century CE (w_a_m_a_01); Bronze portrait bust of a man, 1st half of the 3rd century CE (w_a_m_a_03); Limestone head of a boy with a wreath of leaves, 4th century BCE (w_a_m_c_00); Marble head of a boy wearing a wreath, mid–2nd century CE (w_a_m_c_01); Marble portrait bust of an elderly man, 2nd century CE (w_a_m_o_00); Marble bust of a man, mid-1st century CE (w_a_m_o_01); Marble portrait of a man from a funerary relief, late 1st century BCE (w_a_m_o_02); Terracotta head of a youth, 2nd century BCE (?) (w_a_m_y_01); Limestone head of a youth, 5th century BCE (w_a_m_y_02); [Peasant Woman], 1870s (w_i_f_y_03); [Older Man], 1850s (w_i_m_o_03); Education of the Virgin by Saint Anne, 15th century (w_m_f_a_00); Enthroned Virgin and Child, ca. 1210–20 (w_m_f_a_01); Saint Anne with the Virgin and Child, ca. 1500 (w_m_f_o_01); Seated Virgin and Child, late 15th century (w_m_f_y_01); Saint Luke, late 15th century (w_m_m_y_00); Portrait of Muhammad Khan Shaibani, the Uzbek (d.1510), 16th century (y_r_m_a_00).
+
+Художественный музей Кливленда (Open Access, CC0).
+Chae Yongshin (Korean, 1850–1941): Portrait of a Government Official, 1921 (e_c_m_a_02).
+Class N: Oinochoe (Wine Jug) in the Form of a Woman's Head, c. 475–450 BCE (w_a_f_y_02).
+Gerard David (Netherlandish, 1450/60–1523): Portrait of a Monk, early 1500s (w_m_m_a_00).
+Gion Seitoku (Japanese, active late 1700s–early 1800s): A Beauty, early 1800s (e_r_f_y_01).
+Giustino di Gherardino da Forlì (Italian, 1325–1425): Initial C Excised from a Choral Book: St. Anthony with Antonite Friars, c. 1360–70 (w_m_m_o_01).
+Kitagawa Utamaro (Japanese, c. 1754–1806): The Flirtatious Type, from Ten Types in the Physiognomy of Women, c. 1793 (e_r_f_y_02).
+Master of the Holy Blood (Netherlandish): Saint Catherine, c. 1520 (w_m_f_y_00).
+Master of the Holy Kinship (German): Portrait of a Woman, c. 1490–95 (w_m_f_o_00).
+Watanabe Kazan (Japanese, 1793–1841): Portrait of Ōzora Buzaemon, 1827 (e_i_m_a_00); Portrait of Kō Sūkoku, possibly 1817 (e_i_m_o_01).
+Yōgetsu (Japanese, active late 1400s to early 1500s): Portrait of Sugawara Michizane, late 1400s–early 1500s (e_m_m_o_03).
+Неизвестные авторы: Funerary Portrait of a Young Girl, c. 25–37 CE (d_a_f_c_00); Shah Tahmasp I (1514–1576) Seated in a Landscape, c. 1575 (d_r_m_a_01); Male Haniwa Head, c. 500–600 (e_a_m_y_01); Portrait of an Official, early 1800s (e_i_m_a_03); Portraits of Cho Hyun-myeong and Cho Jae-ho, early 1800s (e_i_m_o_02); Portrait Study of Seigen, 1300s (e_m_m_a_00); Deity, 1100s (e_m_m_a_03); Prince Shōtoku at Age Two (Shōtoku Taishi), early 1300s (e_m_m_c_00); Portrait of Hottō Enmyō Kokushi, c. 1295–1315 (e_m_m_o_00); Portrait of the Mother of Hotto Kokushi, 1680 (e_r_f_o_01); Standing Figure of a Beauty, c. 1690 (e_r_f_y_03); Boy with Puppy, c. 1800 (e_r_m_c_00); Female Figure, Probably a Nature Divinity (Yakshi), c. 75 BCE (s_a_f_a_01); Miniature Female Head, 100s CE (s_a_f_y_02); Head of a Yaksha, c. 125 BCE (s_a_m_a_02); Head of a Rishi, c. 125–150 CE (s_a_m_o_00); Head of a Bodhisattva, 75–early 100s CE (s_a_m_y_02); Bracket with Two Musicians, 100s CE (s_a_m_y_03); Head of a Woman, 1300s–1400s (s_m_f_a_02); Royal Female Figure, late 1000s (s_m_f_y_03); Head of a Deity or a Deified King, mid-900s (s_m_m_a_03); Head of Male Deity, possibly Aiyanar, 600–650 (s_m_m_y_02); Head of a Follower of Shiva, 900s (s_m_m_y_03); Portrait Bust of a Girl, c. 250–75 CE (w_a_f_c_00); Portrait Head of a Noble or Official, 175–200 CE (w_a_m_a_00); Portrait Bust of a Man, 27 BCE–14 CE (w_a_m_a_02); Portrait Head of a Youth, 1–100 CE (w_a_m_y_00); Bust Reliquary of St. Louis, Bishop of Toulouse, late 1300s (w_m_m_a_01); Portrait of a Man, c. 1450 (w_m_m_o_00); Portrait of Phagmo Drupa Dorje Gyalpo (1110–1170), 1200s (y_m_m_a_02); Portrait of Dharmakirti, c. 1400s–1500s (y_m_m_y_00).
+
+Смитсоновский институт (Open Access, CC0).
+Abbott Handerson Thayer, born Boston, MA 1849-died Dublin, NH 1921: Townsend Bradley Martin, 1919 (w_c_m_c_00).
+Alice Pike Barney, born Cincinnati, OH 1857-died Los Angeles, CA 1931: Mirza Sarab, 1927 (d_c_m_a_00); Mrs. Leslie Carter, ca. 1927 (w_c_f_a_02); Jimmy Davis, 1927 (w_c_m_a_02); R. D. Shepherd, 1927 (w_c_m_o_01); Alec Francis, 1927 (w_c_m_o_02); Edward Leiter, 1927 (w_c_m_y_01).
+Bundy and Filley, American, 1887 - 1893: Cabinet card of an unidentified girl, 1892-1893 (u_i_f_c_00).
+Carl Moon, born Wilmington, OH 1879-died San Francisco, CA 1948: Komah-qua-ee, ca. 1937-1943 (u_c_f_y_01); Hopi Pottery Painters, ca. 1937-1943 (u_c_f_y_02); Navajo Silversmith, ca. 1937-1943 (u_c_m_a_03).
+Christoffel Wüst, born France 1801-died after 1859: Mary Livingston Colin Crounse, ca. 1859 (w_i_f_y_02).
+Christopher C. Cook, American, born 1846: Cabinet photograph of a woman, ca. 1885 (u_i_f_a_01).
+Edward T. Avery: Carte-de-visite of a man, 1880s (u_i_m_y_01).
+Eugène Burnand, Swiss, born Moudon, Switzerland 1850-died Paris, France 1921: Old Woman, n.d. (w_c_f_o_02).
+Formerly attributed to He Chong (傳)何充 (active ca. 1078-1085): Portrait of a woman in white: Lu Meiniang 廬媚娘像, 14th century; Yuan dynasty (e_r_f_y_00).
+Formerly attributed to Yan Liben (ca. 600-674): Portrait of a woman in green, 17th century?; Possibly Ming dynasty (e_r_f_a_01).
+Frank Edwin Scott, born Buffalo, NY 1863-died Paris, France 1929: Portrait du peintre par lui-meme, n.d. (w_c_m_a_01).
+Frank G. Smith Jr., American, 1895 - 1940: Photograph of an unidentified man, 1917-1920 (u_c_m_y_02).
+George Catlin, born Wilkes-Barre, PA 1796-died Jersey City, NJ 1872: Mong-shóng-sha, Bending Willow, Wife of Great Chief, 1832 (u_a_f_a_02); Seet-sé-be-a, Midday Sun, a Pretty Girl, 1832 (u_a_f_y_03); Ta-wáh-que-nah, Mountain of Rocks, Second Chief of the Tribe, 1834 (u_a_m_a_03); Eh-toh'k-pah-she-pée-shah, Black Moccasin, aged Chief, 1832 (u_a_m_o_01); Is-sa-wáh-tám-ah, Wolf Tied with Hair, a Chief, 1834 (u_a_m_y_02); A'h-tee-wát-o-mee, a Woman, 1830 (u_i_f_a_03); Pshán-shaw, Sweet-scented Grass, Twelve-year-old Daughter of Bloody Hand, 1832 (u_i_f_c_02); Wah-pe-séh-see, Mother of the Chief, 1830 (u_i_f_o_03); Mi-néek-ee-súnk-te-ka, Mink, a Beautiful Girl, 1832 (u_i_f_y_02); Koon-za-ya-me, Female War Eagle, 1844 (u_i_f_y_03); Ráw-no-way-wóh-krah, Loose Pipestem, a Brave, 1832 (u_i_m_a_00); Wée-ke-rú-law, He Who Exchanges, 1832 (u_i_m_a_01); Ud-je-jock, Pelican, a Boy, 1845 (u_i_m_c_01); Aú-nah-kwet-to-hau-páy-o, One Sitting in the Clouds, a Boy, 1831 (u_i_m_c_02); Ko-mán-i-kin, Big Wave, an Old and Distinguished Chief, 1831 (u_i_m_o_02); Lay-láw-she-kaw, Goes Up the River, an Aged Chief, 1830 (u_i_m_o_03); Hee-doh'ge-ats, a Young Man, 1837-1839 (u_i_m_y_03); Tís-se-wóo-na-tís, She Who Bathes Her Knees, Wife of the Chief, 1832 (u_m_f_a_01); Mún-ne-o-ye, a Woman, 1832 (u_m_f_a_02); Kay-a-gís-gis, a Young Woman, 1832 (u_m_f_y_01); Tow-ée-ka-wet, a Cree Woman, 1832 (u_m_f_y_02); Eé-shah-kó-nee, Bow and Quiver, First Chief of the Tribe, 1834 (u_m_m_a_03); Wee-tá-ra-shá-ro, Head Chief of the Tribe, 1834 (u_m_m_o_00); Bón-són-gee, New Fire, a Band Chief, 1834 (u_m_m_y_03); Chin-cha-pee, Fire Bug That Creeps, Wife of Pigeon's Egg Head, 1832 (u_r_f_a_00); Tchow-ee-pút-o-kaw, a Woman, 1834 (u_r_f_a_01); Ru-ton-ye-wee-ma, Strutting Pigeon, Wife of White Cloud, 1844 (u_r_f_c_00); Shé-de-ah, Wild Sage, a Wichita Woman, 1834 (u_r_f_y_00); Sha-kó-ka, Mint, a Pretty Girl, 1832 (u_r_f_y_01); Ye-hów-lo-gee, The Cloud, a Chief, 1838 (u_r_m_a_00); Co-ee-há-jo, a Chief, 1838 (u_r_m_a_01); Tcha-káuk-o-ko-máugh, Great Chief, a Boy, 1831 (u_r_m_c_00); Me-sóu-wahk, Deer's Hair, Favorite Son of Kee-o-kúk, 1835 (u_r_m_c_01); Bód-a-sin, Chief of the Tribe, 1830 (u_r_m_o_00); Shin-gós-se-moon, Big Sail, a Chief, 1836? (u_r_m_o_01); Deep Lake, an Old Chief, 1831 (u_r_m_o_02); Láh-shee, The Licker, called "Creek Billy", 1838 (u_r_m_y_00); Bread, Chief of the Tribe, 1831 (u_r_m_y_01); Portrait of Polly Sutton Catlin, 1840s (w_i_f_o_00); Portrait of Mary Catlin, ca. 1827 (w_i_f_y_01); Portrait of Putnam Catlin, 1840s (w_i_m_o_01).
+George H. Hite, born Urbana, OH 1807-died New York City ca. 1880: Portrait of a Man, 1867 (w_i_m_a_02).
+George de Forest Brush, born Shelbyville, TN 1855-died Hanover, NH 1941: Polly, 1916 (w_c_f_c_01).
+Henry Brintnell Bounetheau, born Charleston, SC 1797-died Charleston, SC 1877: Mrs. Arthur Middleton (Alicia Hopton Russell), ca. 1840 (w_i_f_a_03).
+Ira D. Gerald Cassidy, born Covington, KY 1879-died Santa Fe, NM 1934: Antonio Concha, Old Man of Taos, 1924 (u_c_m_o_02).
+J. P. Ball & Son, American, 1845 - 1904: Carte-de-visite portrait of a young woman, ca. 1860 (u_i_f_y_01); Cabinet card of an unidentified woman wearing a cameo by J. P. Ball & Son, 1887-1900 (w_i_f_a_00); Cabinet card of three unidentified children seated on caned sofa by Ball & Sons, 1900 (w_i_f_c_00); Cabinet card of two unidentified women photographed by J. P. Ball & Son, 1887-1900 (w_i_f_y_00); Cabinet card of an unidentified man in a bowler hat by J.P. Ball & Son, 1887-1900 (w_i_m_a_00); Cabinet card of an unidentified seated man with a beard by Ball & Sons, 1897-1902 (w_i_m_o_00); Cabinet card of an unidentified boy by J.P. Ball & Son, 1887-1900 (w_i_m_y_00).
+J. Thierry: Carte-de-visite of a woman in tignon, 1860s (u_i_f_o_02).
+James G. Brayton, American, born 1822: Carte-de-visite of a young family in Napa, California, 1865-1888 (u_i_f_a_00); Carte-de-visite of a young woman, 1865-1888 (u_i_f_a_02).
+John Elliott, born Lincolnshire, England 1859-died Charleston, SC 1925: Alan Seeger, ca. 1917-1925 (w_c_m_a_03); William Halsall Cheney, ca. 1917-1925 (w_c_m_y_00); Philip N. Rhinelander, ca. 1917-1925 (w_c_m_y_02).
+Laura Wheeler Waring, born Hartford, CT 1887-died Philadelphia, PA 1948: Anna Washington Derry, 1927 (u_c_f_o_02).
+Louis Janousek, American, 1857 - 1934: Photograph of a man and woman in formal clothes, late 19th century (u_i_m_y_00).
+Mark Hopkins Strong, American: Carte-de-visite of a woman in Napa, California, 1865-1888 (u_i_f_o_00).
+Nicholas R. Brewer, born High Forest, MN 1857-died St. Paul, MN 1949: Dr. William Henry Holmes, ca. 1923-1924 (w_c_m_o_00).
+Oliver Studio, American, 1906 - 1912: Photograph portrait of an unidentified woman, 1906-1912 (u_c_f_a_03).
+Неизвестные авторы: Genealogy and portraits of the Li family, 1368-1644; Ming dynasty (e_m_m_a_02); Portraits and documents of the Gong family, 1368-1644; Ming dynasty (e_m_m_o_02); Queen Sembiyan Mahadevi as the Goddess Uma, 10th century; Chola dynasty, Reign of Queen Sembiyan Mahadev (s_m_f_y_01); Photograph of a family posing in front of a house, early 20th century (u_c_f_a_00); Photographic postcard of man and a seated woman in western wear, 1907-1915 (u_c_f_a_01); Mounted photograph portrait of a woman wearing a fur stole, 1920s - 1940s (u_c_f_a_02); Postcard of Ruby, a Pullman maid, with a young girl, 1904-1918 (u_c_f_c_00, u_c_f_y_00); Photographic postcard of an unidentified young girl, 1904-1918 (u_c_f_c_01); Tinted photograph of young Mae Reeves, ca. 1915 (u_c_f_c_02); Photographic postcard of two unidentified women, 1918-1930 (u_c_f_o_00); Photographic print of two women sitting inside a house, early-mid 20th century (u_c_f_o_01); Photographic portrait of a man and woman on floral paper backing, early 20th century (u_c_m_a_00); Photograph of two men and three women., late 19th century - early 20th century (u_c_m_a_01); Photographic print of a man, early 20th century (u_c_m_a_02); Photographic print of a young boy, early 20th century (u_c_m_c_00); Photographic postcard of boy on a horse in front of a bucolic backdrop, 1915-1918 (u_c_m_c_01); Photographic postcard of a young boy, 1904-1918 (u_c_m_c_02); Photographic postcard of three unidentified men, 1904-1918 (u_c_m_o_00); Photographic postcard portrait of a man wearing a hat and overalls, early 20th century (u_c_m_o_01); Photographic print of a woman sitting and a man standing, early 20th century (u_c_m_y_00); Photographic postcard featuring headshot of a man, 1918-1930 (u_c_m_y_01); Photographic postcard of a man in wooly chaps holding a coil of rope, 1917-1930 (u_c_m_y_03); Tintype of a girl in a plaid dress, 1870s (u_i_f_c_01); Tintype depicting woman in white shawl, after 1870s (u_i_f_o_01); Carte-de-visite of a woman with a young boy, 1865 (u_i_f_y_00); Tintype of two children, 1856-1900 (u_i_m_c_00); Photograph of a man with a beard wearing a dark colored suit and vest, late 19th century - early 20th century (u_i_m_o_00); Carte-de-visite of a man with walking stick, hat, and jacket, 1865-1870s (u_i_m_o_01); Photograph of a man wearing a suit, vest and necktie, late 19th century (u_i_m_y_02); Portrait of a Girl, ca. 1925 (w_c_f_c_02); Martha Battle Fort, ca. 1835 (w_i_f_a_01); Girl in a Pink Dress, ca. 1860 (w_i_f_c_01); Samuel Bowden, late 18th to early 20th century (w_i_m_c_02); Christopher Burdick, ca. 1835 (w_i_m_y_01).
+
+Национальная галерея искусства, Вашингтон (Open Access, CC0).
+Abbott Handerson Thayer: Self-Portrait, 1919 (w_c_m_a_00).
+Albrecht Dürer: Portrait of a Clergyman (Johann Dorsch?), 1516 (w_r_m_a_02).
+American 18th Century: The Domino Girl, c. 1790 (w_r_f_c_02).
+Andrea del Castagno: Portrait of a Man, c. 1450 (w_m_m_a_04).
+Attributed to Antonello da Messina: Portrait of a Young Man, c. 1475/1479 (w_m_m_y_03).
+Attributed to Sandro Botticelli: Madonna and Child with Angels, 1465/1470 (w_m_m_c_00).
+Follower of Dirck Bouts: Portrait of a Donor, c. 1470/1475 (w_m_m_o_03).
+Frans Hals: Portrait of a Gentleman, 1650/1652 (w_r_m_a_03); Portrait of a Member of the Haarlem Civic Guard, c. 1636/1638 (w_r_m_a_04); A Young Man in a Large Hat, 1626/1629 (w_r_m_y_01).
+George Bellows: Little Girl in White (Queenie Burnett), 1907 (w_c_f_c_00); Florence Sittenham Davey (Mrs. Randall Davey), 1914 (w_c_f_y_02).
+Giovanni Battista Tiepolo: Young Lady in a Tricorn Hat, c. 1755/1760 (w_r_f_y_02).
+James Jebusa Shannon: Nora McMullen Mellon (Mrs. Andrew W. Mellon), 1910 (w_c_f_a_01).
+John Singer Sargent: Mary Crowninshield Endicott Chamberlain (Mrs. Joseph Chamberlain), 1902 (w_c_f_y_01).
+Louis Le Nain: Peasant Interior, c. 1645 (w_r_f_a_02, w_r_m_c_03).
+Maarten de Vos: Portrait of a Woman Aged Sixty-Eight, 1569 (w_r_f_o_01).
+Moretto da Brescia: Portrait of a Lady in White, c. 1540 (w_r_f_a_03).
+Pompeo Batoni: Portrait of a Gentleman, c. 1762 (w_r_m_y_03).
+Rembrandt van Rijn: A Woman Holding a Pink, 1656 (w_r_f_y_03).
+Rembrandt van Rijn and Workshop (Probably Govaert Flinck): Man in Oriental Costume, c. 1635 (d_r_m_a_00).
+Robert Henri: Elizabeth Virginia Laning Bradner Smith (Mrs. George Cotton Smith), 1908 (w_c_f_o_01).
+Rosso Fiorentino: Portrait of a Man, early 1520s (w_r_m_y_02).
+Sir William Orpen: Mrs. Charles S. Carstairs, 1914 (w_c_f_y_00).
+The Beardsley Limner: Girl in a Pink Dress, c. 1790 (w_r_f_c_01).
+Thomas Eakins: Harriet Husson Carville (Mrs. James G. Carville), 1904 (w_c_f_a_00).
+Workshop of Pietro Perugino: Madonna and Child with Two Angels, Saint Rose, and Saint Catherine of Alexandria, late 1480s/early 1490s (w_m_f_y_04).
+
+Викисклад (Wikimedia Commons), общественное достояние или CC0.
+Abdullah frères: Turkish woman, full-length portrait, seated, facing front, holding parasol, between 1880 and 1900 (d_i_f_a_01).
+Abram Arkhipov: «Живопись «Крестьянин»» Belarusian: Жывапіс «Сялянін», between 1880 and 1889 (n_a_m_a_02); Bäuerin Peasant Woman, before 1922 (n_c_f_y_02).
+Aleksey Antropov: «Портрет А.М.Измайловой» Portrait of A.M.Izmailova, 1759 (n_r_f_a_03); Portrait of the children of the Austrian Empress Maria Theresa, 1760 (n_r_f_c_01, n_r_f_c_02); Portrait of Anna Vasiliyevna Buturlina (1708-1771), 1763 (n_r_f_o_03).
+Aleksey Mikhaĭlovich Korin: Old woman by A.M. Korin (1880s, Palekh museum), 1880s (n_m_f_o_01).
+Alessandro Mattia / Formerly attributed to Francisco de Zurbarán: Portræt af Laura Chigi Portrait of Laura Chigi, between 1646 and 1679 (w_r_f_c_03).
+Alexander Roslin: Sofia Albertina, Princess of Sweden, 1775 (n_r_f_y_00).
+Alexei Harlamov: Portrait of the children of Paul Pavlovich Demidoff, 2nd Prince of San Donato (1839-1885), 1883 (n_i_f_c_04, n_i_m_c_03).
+Alexey Venetsianov: «Голова старика», Не позднее 1827 (n_a_m_o_00); «Портрет М.М. Философовой», 1828 (n_i_f_a_00); «Портрет А. А. Венециановой», Не позднее 1826 (n_i_f_c_00); Girl in a Shawl, late 1820-х (?) (n_i_f_y_00); «Девушка в платке», late 1820-х (?) (n_i_f_y_01); «Портрет П.В. Хавского», Не позднее 1827 (n_i_m_a_00); «Портрет детей Панаевых с няней», 1841 (n_i_m_c_00); Portrait of Putyatin kids, between 1831 and 1833 (n_i_m_c_01); «Портрет П.И. Милюкова», 1820s (n_i_m_o_01); «Портрет А.И. Бибикова», between 1803 and 1806 (n_i_m_y_00); «Портрет М.А. Фонвизина», 1812 (n_i_m_y_01); «Портрет М.А. Венециановой в русском наряде», late 1820-х (n_m_f_o_00); Old Nurse in Shlyk, circa 1829 (n_m_f_o_02).
+Aliquli Jabbadar: A seated portrait of an emperor, probably Shah Sulayman Safavi, Attributed to Ali Quli Jab, between 1670 and 1680 (d_r_m_a_03).
+Anders Zorn: Dalecarlian woman from Mora, 1904 (n_c_f_a_02); Ols Maria, 1918 (n_c_f_y_03); Skerikulla, 1910s (n_c_f_y_04); Possibly Carl Fredrik Liljevalch d.y., 1906 (n_c_m_o_02); Maria Sheldon Scammon, 1895 (n_i_f_o_03); Brudboken, 1883 (n_i_f_y_03).
+Andrei Petrovich Ryabushkin: Портрет И.Ф,Тюменева с женой, 1890s (n_c_m_a_00); Девочка с куклой, Первая половина 1890-х (n_i_f_c_01); Русский: Диакон. Этюд, 1888 (n_m_m_a_00); Стрелец (n_r_m_o_02).
+Anna Ancher: Interiør med en ung pige, der fletter sit hå A Young Girl Plaiting her Hair, 1901 (n_c_f_c_01).
+Antoin Sevruguin, Gertrude Bell, Mark Sykes: Saring Mahmoud, Yezidi Chief, 1915, 1915 (d_c_m_a_01).
+Artist unknown, attributed to the family of Ghulam Ali Khan: Five Recruits: Ummee Chund, Indur, Goolzaree, Bukhtawur and Juhaz, between circa 1815 and circa 1816 (s_i_m_y_01, s_i_m_y_02).
+Attributed to David Beck: Johan Kasimir, 1589-1652, Count Palatine of Zweibrücken, Unknown date (n_r_m_o_01).
+Augustin Abel Hector Léveillé: Hector Leveillé - Inde - 141- Jeune et riche, between circa 1887 and circa 1890 (s_i_f_y_04).
+Autor portretu trumiennego nieznany: Katarzyna z Bukowieckich Błociszewska, XVII w. (n_r_f_y_04).
+Bain News Service, publisher: Turkish Beauty (Turkey) LCCN2014700838, 1910 (d_c_f_y_00).
+Baron Raimund von Stillfried: [Chinese Woman Sitting with Basket], 1870s (e_i_f_a_01).
+Carl Frederik von Breda: Jakob Fredrik de Ron (1781–1854), grosshandlare Jacob Fredrik de Ron, 1798 (n_r_m_y_01).
+Carl Gustaf Pilo: Portræt af hertuginde Antoinette Amalie af Braunschweig-Wolfenbüttel, between 1726 and 1793 (n_r_f_o_00).
+Cesare Biseo (1844–1909): Constantinople(1878)-Turkish peasant, 1894 (d_i_f_a_00).
+Christen Købke: Portrait of Carl Adolf Feilberg, 1835 (n_i_m_y_02).
+Commons 356568: Al-Sayed Pasha Abaza, 1922-01-01 (d_c_m_o_00).
+Company School: A blacksmith in front of his fire with one hand on a chain attached to the bellows, 19thC(early) (s_r_m_y_00).
+Constantin Hansen: En lille pige, Elise Købke, med en kop foran sig Portrait of a Little Girl, Elise Købke, w, 1850 (n_i_f_c_03).
+David Beck: Louis De Geer d.ä. 1587-1657, 1650s (n_r_m_o_00).
+Dmitri Ermakov (died 1916), photographer, as credited in the photograph’s National Library record. Arakishvili authored: Mingrelian woman, portrait by Dmitri Ermakov (published by 1896, National Library of Georg, before 1897 (d_i_f_y_03).
+Dmitri Yermakov: Armenian noble woman from Tiflis Dmitri Ivanovich Yermakov, before 1916 (d_c_f_y_01); Ermakov. № 3729. Mingrelian princess Chkonia. 23, from 1845 until 1916 (d_i_f_a_03).
+Dmitry Levitzky: «Портрет М.А.Дьяковой» Portrait of Maria Dyakova, 1778 (n_r_f_y_02).
+Dumas, Tancrède R., photographer: Turkey. Young woman. Dame Virique - Dumas. LCCN2004670414, 1860 (d_i_f_y_01).
+Edmonston, Washington, D.C. (Photographer): Lady Anne Azgapetian, wife of General Azgapetian, of Armenia, who will be one of the many , [1921 Jan.-Feb.?] (d_c_f_a_03, d_c_f_c_00).
+Edwin Munsell Bliss, 1848-1919.: Armenianwomena, 1896 (d_i_f_a_02).
+Eugène Burnouf, J-J Chabrelie, A. Geringer: L' Inde Française19a, between 1827 and 1835 (s_i_f_a_03).
+Fausto Zonaro: 1914-02-16, La Ilustración Artística, Gitana turca, Fausto Zonaro (cropped), 1914-02-16 (d_c_f_a_00).
+Federico Zuccaro: Татарин, XVI-th century (y_r_m_a_02).
+Felice Beato: Masayuki Okudaira in his youth, before 1877 (e_i_m_y_04).
+Franz von Lenbach: Franz von Lenbach Bildnis eines Arabers 1876, 1876 (d_m_m_a_03).
+Fyodor Rokotov: Unknown officer, 1757 (n_r_m_y_02).
+Fyodor Slavyansky: Old woman with stick by F.Slavyanskiy (1840s, Russian museum), 1840s (n_i_f_o_02).
+Gary Todd: 2011 Qin State- Sitting Terracotta Figure, 3rd century BC (e_a_m_a_01); 2014 Qin Terracotta Officer 01, 3rd century BC (e_a_m_a_02); 2019 Qin Shihuang Terracotta Civil Official, 3rd century BC (e_a_m_a_03); 2019 Qin Terracotta Warrior 01, 3rd century BC (e_a_m_o_00); 2009 Qin State- Squatting Terracotta Figure 02, 3rd century BC (e_a_m_y_02); 2016 Qin Shihuang Terracotta Warrior, Pit 1, 3rd century BC (e_a_m_y_03).
+Gaspard-Félix Tournachon (1820-1910). Nadar Atelier. Paris 1862.: Bunkyu Japanese Embassy to Europe Matsudaira Takenouchi Kyogoku Shibata 1862, 1862 (e_i_m_y_00).
+Gentile Bellini: A Turkish woman, between circa 1479 and circa 1481 (d_m_f_y_02).
+George Albert Frost: George Albert Frost Tatarenmädchen, 19 th century (y_r_f_y_02).
+Gerhard Sisters, photographer: Chinese girls LCCN2011648553, 1904 (e_c_f_c_02, e_c_f_c_03).
+Gottfried Lindauer: Mere Kuru Te Kati, by Gottfried Lindauer, 1903 (s_i_f_o_00); Pare Watene, 1878 (s_i_f_y_02); Wiremu Tamihana, by Gottfried Lindauer (s_i_m_a_02); Portrait of Mr Paramena, 1885 (s_i_m_a_03); Pera Tutoko, by Gottfried Lindauer, circa 1880 (s_i_m_o_01); Heta Te Haara, by Gottfried Lindauer, 1896 (s_i_m_o_02); Te Paea Hinerangi, by Gottfried Lindauer, 1896 (s_m_f_a_01); Kuinioroa, Daughter of Rangi Kopinga - Te Rangi Pikinga, 1880s (s_m_f_o_00); Hamiora Tu, by Gottfried Lindauer (s_m_m_y_01); Mrs Mihiterina Takamoana, by Gottfried Lindauer, 1887 (s_r_f_a_01); Rangi Topeora, by Gottfried Lindauer, circa 1863 (s_r_f_o_00); Kewene Te Haho, 1890s (s_r_m_a_02); Paora Tuhaere, by Gottfried Lindauer, 1895 (s_r_m_o_02).
+Gottfried Lindauer (1839-1926): Mrs Paramena, by Gottfried Lindauer, 1885 (s_i_f_a_02).
+Gottfried Lindauer (1839–1926): Tāmati Pirimona Marino by Gottfried Lindauer, unknown, but the subject died in 1877 or 1887 (s_m_m_a_02).
+Grigoriy Myasoyedov: Портрет старухи, before 1911 (n_i_f_o_01).
+H. F. B. Lynch: Yûsuv Bey of Köshk, 1901 (d_c_m_a_02).
+Harold Stephen Bucklin: Children carrying goose in basket, by Harold Stephen Bucklin, c. 1923-1924, from the Digit, between circa 1923 and circa 1924 (e_c_m_c_00, e_c_m_c_03).
+Harris & Ewing: Keishirō Matsui's wife 1910, 1910 (e_c_f_a_02).
+Heo Ryeon: KimJeonghui, Unknown date (e_i_m_o_00).
+Hermann Kern: Pheasant Hunter, 1905 (n_a_m_o_01).
+Hildegard Thorell: Albert Theodor Gellerstedt, 1836-1914, konstnär och arkitekt, lärare på KA och KTH, 1909 (n_c_m_o_00).
+Holga Reinhard: Malerinden Ane Marie Hansen The Painter Ane Marie Hansen, 1897 (n_i_f_a_03).
+Ilya Repin: «Портрет Александры Боткиной», 1901 (in Julian calendar ) (n_c_f_a_01).
+Internet Archive Book Images: Life and light for woman (1873) (14782419005), 1873 (d_m_m_o_00); Women of all nations, a record of their characteristics, habits, manners, customs and infl, 1908 (e_i_f_c_01).
+Ivan Kabanov: Ivan Davydov, between 1854 and 1856 (n_i_m_y_03).
+Ivan Khrutsky: Old Woman Knitting a Sock, 1838 (n_i_f_o_00).
+Ivan Kramskoi: Forester, 1879 (n_a_m_a_03); Vasily Samoylov, 1881 (n_i_m_o_03).
+Jaspar Beckx: Pedro Sunda, tjener hos Dom Miguel de Castro Pedro Sunda, a Servant of Don Miguel de Castr, 1640 (u_r_m_y_02).
+Jens Juel: Løbende dreng. Marcus Holst von Schmidten A Running Boy. Marcus Holst von Schmidten, 1802 (n_r_m_c_00).
+Jessie Tarbox Beals: "Aw Moy, A China girl". (from the Chinese Village section of the Pike at the 1904 World's , 1904 (e_i_f_c_00).
+Johan Rohde: Portræt af den svenske maler Gustaf Wolmar, 1902 (n_c_m_a_01).
+Johann Georg Ziesenis: Portræt af kunstnerens datter Elisabeth, gift Lampe Portrait of the Artist's Daughter Elis, between 1760 and 1776 (n_r_f_a_00).
+John Thomson: CHINESE FEMALE COIFFURE, before 1898 (e_i_f_a_02); MONGOLS, before 1898 (y_m_m_o_00, y_r_f_a_01).
+Jona Lendering: Dalverzin Tepe, Head, 1st-3rd century (y_a_m_y_01).
+José Domingo Gabor: Self-portrait, Unknown date (s_i_m_y_03).
+Kadınlar Dünyası Dergisi: 1914 04 17 Kadinlar Dunyasi Aziz Haydar Hanim, 1914-04-17 (d_c_f_a_01).
+Karel van Mander III: Portrait of an Old Woman, Wife of Christian Jacobsen Drakenberg, née Bagge (?), between 1624 and 1670 (n_r_f_o_01).
+Karl Bryullov: Yakov Yanenko, 1841 (in Julian calendar ) (n_i_m_a_02).
+Karl Hampeln: Kalmyk princes Tyumenevy (by K. Hampeln), first part of 1820-s (y_i_m_a_01, y_r_m_o_00).
+Kazimierz Sichulski: Kazimierz Sichulski - Bust of Hutsul, 1906, 1906 (n_a_m_o_02); Young Hutsul, 1905 (n_c_m_y_00).
+Konstantin Makovsky: Herring dish, 1867 (n_a_f_y_00); Portrait of a man (n_a_m_a_01); Group Portrait of M.S. Volkov, S.N. Volkova and S.M. Volkov-Monsey, 1900 (n_c_f_c_00); Portrait of Princess M. M. Volkonskaya (1863—1943), 1884 (n_i_f_a_01); Rozalia Pavl. Polyakova by K.Makovskiy (1883, GIM), 1883 (n_i_f_a_02); The Russian Bride's Attire, 1889 (n_m_f_y_01); The Boyarina, 1885 (n_m_f_y_02); Boyar daughter, 1895 or before (n_m_f_y_03); Portrait of Zaporozhian Cossack, 1884 (n_r_m_a_01).
+Leon Wyczółkowski: Hucuł, 1901 (n_a_m_y_00).
+Lindauer, Bohumír Gottfried, 1839-1926: Hinepare, circa 1890 (s_m_f_y_02).
+Lucas Cranach the Elder: Portræt af hertuginde Barbara af Sachsen, 1478-1534 (hustru til Georg den Skæggede) Portra, after 1537 (n_r_f_a_01).
+Made by: Janí Connected with: Engelbert Kampfer: Portraits of a Persian qizilbash and a woman, 1684-1685 AD (1096 AH ) (d_r_m_a_02).
+Marcos Fecit: Portrait of an Asian Man, between 1640 and 1650 (d_r_m_y_02).
+Mary Osborn Douthit et al: Souvenir of Western Women 0201 Chinese mother and children, 1905 (e_i_f_a_03).
+Mathew Benjamin Brady: Japanese, between circa 1860 and circa 1865 (e_i_m_o_03).
+Metropolitan Museum of Art: Standing guard figure, Seljuk period, Iran, late 12th-13th century, late 12th-13th century (d_m_m_y_02).
+Michael Ancher: Pigen med solsikkerne A Girl with Sunflowers, 1889 (n_i_f_y_02).
+Mid 16th century: A qizilbash and his steed entangled by a dragon. mid 16th century. MS M.386.6r (miniature), mid 16th century (y_r_m_a_04).
+Miscellaneous Items in High Demand, PPOC, Library of Congress: Group of Tartars (i.e., Tatars), maiden & boy at small village near Minisinsk (i.e., Minus, 1885 (y_i_f_c_00, y_i_f_y_03); Group of Tartars (i.e., Tatars) at small village near Minisinsk (i.e, Minusinsk) LCCN99615, 1885 (y_i_m_a_02).
+Muhammad Zaman. Original uploader was Евгений Ардаев at ru.wikipedia: A prince on horseback with attendants, 1670-85 (d_r_m_y_03).
+N.V. Dorph: Tandlæge Alfred Bramsen, 1925 (n_c_m_o_03).
+National Media Museum from UK: Femme du Luxor (Woman from Luxor) (3588099363), 1880 (d_i_f_y_00); Egyptian man (3588099169), 1880 (d_i_m_y_03).
+Nikolay Rachkov: Nikolay Rachkov Devochka s Yagodami, 1879 (n_a_f_c_01).
+No photographer credited.: DoraMohiniMayaDas1922, 1922-01-01 (s_c_f_a_02).
+Orest Kiprensky: «Неаполитанские мальчики-рыбаки» Neapolitan Fisherboys, 1829 (n_a_m_c_00, n_a_m_c_01).
+Original uploader was Fowler&fowler at en.wikipedia: Kashmiri children in churidar 1890, 1890 (s_i_f_c_02, s_i_m_c_00).
+P.J. Kenedy & Sons: J. Barlin 1910, 1910 (s_c_m_o_00).
+Pauly, T.: Забайкальские буряты, 1862 (y_r_m_a_03).
+Peder Severin Krøyer: Portrait of Baron Otto Ditlev Rosenørn-Lehn, 1891 (n_i_m_o_02).
+Per Krafft the Younger: Mattias Rosenblad (1758-1847), greve, justitiestatsminister, gift med Charlotta Maria Tout, 1837 (n_i_m_o_00).
+Possibly Daniel Schultz / Formerly attributed to Guido Reni / School of Rembrandt: Portrait of a Polish-Lithuanian Tatar (?) in a fur hat and a cuirass, mid 17 th century (y_r_m_a_01).
+Pyotr Shamshin: «Портрет графини Екатерины Фёдоровны Толстой», 1845 (in Julian calendar ) (n_i_f_c_02).
+Raja Ravi Varma: Portrait of a Lady, 1893 (s_i_f_a_00); The Maharashtrian Lady, Unknown date (s_i_f_a_01); Gypsies, 1893 (s_i_f_c_01, s_r_f_a_02); Malabar Beauty, by Raja Ravi Varma, before 1906 (s_i_f_y_00); Village Belle, by Raja Ravi Varma, Unknown date (s_i_f_y_01); Expectation, 1893 (s_i_f_y_03); Kerala Varma Valiya Koil Thampuran, 1880 (s_i_m_a_01); Malayalam: ലുബ്‌ധന്‍ The Miser, 1901 (s_i_m_o_00); The Maharani of Travancore, 1887 (s_m_f_a_00); The Parsee Lady, Unknown date (s_r_f_a_00); Woman Holding a Fruit, late 19 th century (s_r_f_y_00); A Tamil Lady Playing the Swarbat, 1874 (s_r_f_y_01); Lady at Ball Game, circa 1894 (s_r_f_y_02); Nobleman from Central India, Unknown date (s_r_m_a_01).
+Ryūsei Kishida: Village Daughter by Kishida Ryusei (Shimonoseki City Art Museum), 1919 (e_c_f_c_01); Portrait of Kawabata Masamitsu by Ryusei Kishida, 1918, oil on canvas - National Museum of, 1910s (e_c_m_a_03); Portrait of Koya Yoshio by Ryusei Kishida, 1916, oil on canvas - National Museum of Modern, 1916 (e_c_m_y_01).
+Scan by NYPL: Chinese boys (NYPL Hades-2359261-4043617), 1910 (e_c_m_c_01, e_c_m_c_02); Chinese life, boy carrying baby (NYPL Hades-2359280-4043636), 1909 (e_i_m_c_00); Samurai warrior in armour (NYPL Hades-2360271-4044070), 1900 (e_i_m_y_01).
+Sergei Prokudin-Gorskii: ArtvinArmenianWoman, 1909-1912; Digital color composite made for the Library by B (d_c_f_a_02).
+Seweryn Obst: Obst Hutsul woman, before 1917 (n_a_f_y_01).
+Taisho-era photographer: Kishida Reiko age 9 (1923), 1923 (e_c_f_c_00).
+Taras Shevchenko: Taras Shevchenko TS15, between 1856 and 1857 (y_i_f_y_04).
+Thomas Stamford Raffles: Javan of the lower class (restored), 1817 (s_r_m_y_01).
+Thomas Witlam Atkinson: A group of Kirghiz, 1858 (y_a_f_a_00, y_a_m_a_01).
+Ulrika Pasch: Axel Kristian Reuterholm (1753-1811), friherre, president, gift med Lovisa Charlotta Malm , 1780 (n_r_m_y_00).
+Underwood: Sofia Reyes de Veyra 1921 Jan. 28, 1921-01-28 (s_c_f_a_00).
+United States Department of State: Conchita Rocha Carlotta's passport application, 1920 (s_c_f_a_03).
+Valentin Serov: Mika Morozov, 1901 (n_c_m_c_00).
+Vasily Andreevich Tropinin: «Портрет женщины в повойнике», early 1820-х (n_a_f_a_01); «Портрет Николая Уткина», circa 1841 (in Julian calendar ) (n_i_m_a_03); «Портрет А.В.Тропинина» Portrait of A.V.Tropinin, circa 1818 (n_i_m_c_02).
+Vasily Surikov: «Портрет хакаски», 1909 (y_a_f_y_00).
+Vasily Vereshchagin: Старуха-нищенка девяносто шести лет, circa 1891 (n_a_f_o_01); Манчжурка племени солонов, 1869—1870 (y_i_f_y_00); Lully (Gypsy), between 1867 and 1868 (y_i_m_a_00).
+Vigilius Eriksen: Count Grigory Orlov, 18 th century (n_r_m_a_02).
+Vladimir Borovikovsky: Portrait of Torzhok peasant Christinya, circa 1795 (n_m_f_a_02); Unknown in blue shawl, 1795 (n_r_f_a_02); Grand Duchess Elena Pavlovna of Russia (1784-1803), later duchess of Mecklenburg-Schwerin, circa 1796 (n_r_f_c_00); «Портрет графа Г.Г. Кушелева с сыновьями Александром и Григорием » Portrait of count G.G. , Ок. 1804–1805 (n_r_m_c_01, n_r_m_c_02).
+Wilhelm Kiesewetter: Kalmückinn Kalmyk woman, by 1865 (y_i_f_y_01).
+Yehuda Pen: Old Woman Reading, 1907 (n_c_f_o_00).
+anonimus: The Holy Blessed Princes and Passion-Bearers Boris and Gleb. Novgorod School of Icon Paint, 14 th century (n_m_m_a_01, n_m_m_y_00).
+Александр Сигачёв: Novgorod Art and History Museum - The Virgin with the Child from Petr and Pavel church in , 14th century (n_m_f_a_00).
+Василий Иванович Суриков: Surikov Gorojanka Portret Aleksandri Ivanovni Emelyanovoi urojdennoi Shreider, 1902 (n_a_f_a_00); Kazak v krasnoi rubahe, 19 th century (n_a_m_a_00); Surikov Portret Dobrinskoi, 1911 (n_c_f_a_00); Surikov Devushka s kosami Portret Dobrinskoi, 1910 (n_c_f_y_00); Surikov Golovka devushki Portret Haminovoi, 1908 (n_c_f_y_01); Surikov Portret doktora Ezerskogo, 1910 (n_c_m_o_01); Surikov Portret A. I. Surikova, 1890 (n_i_m_a_01); Portret boyarini, 19 th century (n_m_f_y_00); Surikov Golova monahini, 1880 (n_r_f_y_01); Surikov Golova soldata barabanschika, 1898 (n_r_m_a_00); Surikov Golova hakasa, 1893 (y_a_m_a_00); Surikov Golovi tatar starika i molodogo, 1893 (y_a_m_y_00).
+Джон Кэстль (также известен как Ян (Яган, Иоганн) Кассель: Bashkir by Castle 01, before 1740 (y_r_m_y_00).
+Л. К. Плахов: Old woman by L.K.Plakhov (1830s, Russian museum), Первая половина 1830-х (n_a_f_o_00).
+Майнагашев С.Д.: Секпен, between 1913 and 1914 (y_c_f_y_03).
+Неизвестные авторы: Fayum Portrait of a Woman, 3rd-4th century (d_a_f_a_02); Portrait of a Noblewoman, between 145 and 155 (d_a_f_a_03); Fayum mummy portrait (100-120 AD) - British museum, EA74706, between 100 and 120 (d_a_f_y_03); Boy with a Floral Garland in His Hair, ca. 200-230 C.E. (d_a_m_y_03); (Esadze, 1913) 21, 1913 (d_c_f_o_00); Nurse Nino Kharabadze 1917, 1918 (d_c_f_y_02); Nobility from Georgia (Esadze, 1913) 26, 1913 (d_c_f_y_03); SHT003, 1917 (d_c_m_a_03); Ahmed Bey el-Bakry, 1909 (d_c_m_y_00); Georgian girl 1881, 1881 (d_i_f_y_02); 3. Turquie d'Asia - 8. Vilayet d'Erzeroum - 20. Planche, 1873 (d_i_m_o_02); 3. Turquie d'Asia - 9. Vilayet Diarbèkir - 21. Planche, 1873 (d_m_m_a_01); 3. Turquie d'Asia - 9. Vilayet Diarbèkir - 23. Planche, 1873 (d_m_m_a_02, d_m_m_y_01); Armenian woman, circa 1682 (d_r_f_a_00); A rare Safavid oil painting depicting a lady in European dress standing in an interior, middle or second half of 17 th century (d_r_f_y_03); Aoyama Nao, February 1928, 1928-02 (e_c_f_a_00); Kikue-Yamakawa-1, between 1920 and 1929 (e_c_f_a_03); Fr. Robert Cairns, MM, standing with two children, China, ca. 1918-1938 (MFB-LS0276), circa 1918 (e_c_f_c_04); Hirota Yukiko, circa 1930s (e_c_f_o_00); 1912 Ishikawa Setsuko, 1912 (e_c_f_y_00); 1918年相馬俊子, circa 1918 (e_c_f_y_01); Ineko-Sata-1, 1929 (e_c_f_y_02); Akimoto Harutomo, 1930-04 (e_c_m_a_01); Aoki Shuzo, before 1914 (e_c_m_o_00); Advertisement of Taiwan Columbia 02, 1930-09 (e_c_m_y_00); 宋代后半身像, Song dynasty (960-1279) (e_m_f_a_02, e_m_f_a_03, e_m_f_o_00, e_m_f_o_01, e_m_f_y_02, e_m_f_y_03); Kim Seok-Ju, 17 th century (e_r_m_a_02); Official portrait of Yi Gwi, Unknown date (e_r_m_a_03); Korea-Portrait of Kim Jangsaeng, ca.17세기 (e_r_m_o_02); Dameportræt Portrait of a Woman, 1472 (n_m_f_a_01); Kirillo-Belozersky iconostasis 02. Nathan, Haggai, Samuel, 1497 (n_m_m_a_02); Kirillo-Belozersky iconostasis 01. Habakkuk, Jeremiah, Jonah, 1497 (n_m_m_o_00); Kirillo-Belozersky iconostasis 03. Micah, Elijah, Gideon, 1497 (n_m_m_o_01); David of yaroslavl, late 15th century (n_m_m_y_01); Kirillo-Belozersky iconostasis 04. Daniel, David, Solomon, 1497 (n_m_m_y_02); Joanna Jadwiga Dziembowska, c. 1755, c. 1755 (n_r_f_o_02); Coffin portrait of Ewa Bronikowska of Osęk III coat of arms (c. 1662-1672)., 1672 (n_r_f_y_03); Coffin portrait of Zygmunt Dziembowski., circa 1674 (n_r_m_a_03); Coffin portrait of Stanisław Maj, 1703 (n_r_m_a_04); Metropolitan Ivan Maksimovich, XVIII (n_r_m_o_03); Jan Gniewosz, circa 1708 (n_r_m_y_03); Childhood in the Moslem World photo 33, 1915 (s_c_f_c_00); Moolam Thirunal Rama Varma of Travancore, photograph was first published in 1903 (s_c_m_a_00); Aliarcham (1921), 1921-01-01 (s_c_m_y_00); Childhood in the Moslem World photo 36, 1915 (s_c_m_y_01); Water-colour drawing of a female musician from Ramnagar, Punjab, March 1860, 1860-03 (s_i_f_o_01); Adipati Sasranagara of Surakarta, Mid 19th-century (s_i_m_o_03); A Mughal Infantryman, circa 1850 (s_r_m_a_03); A Priestly Figure Seated, Circa 1850 (s_r_m_o_01); Gulzhaukhar Seydalina-Beremzhanova, before 1917 (y_c_f_a_00); A young Buriat woman, 1900s (y_c_f_y_00); Монгольская женщина, between circa 1910 and circa 1925 (y_c_f_y_01); Amre Aitbakin, before 1917 (y_c_m_a_00); Княгиня Эльзята Бегалиевна Тундутова 1885-1895гг i v1-a 6wdo3slxl6sey9ba, between 1885 and 1895 (y_i_f_y_02); Tipy narodnostei turkestanskago kraia. Cholak-Kazachki. Chini-kyz 14259v, between 1865 and 1872 (y_i_f_y_05); A young bukharian-jewish girl. 1871-1872 years, 1872 (y_i_f_y_06); 《元代后半身像册-后 纳罕》, 14th century (y_m_f_a_00); 《元代后半身像册-顺宗皇帝后 塔济》, 14th century (y_m_f_a_01); 《元代后半身像册-后妃（1）》, 14th century (y_m_f_o_00); 《元代后半身像册-武宗皇帝后》, 14th century (y_m_f_y_00); 《元代后半身像册-后妃（2）》, 14th century (y_m_f_y_01); 平王諾木干 世祖皇帝第四子, Yuan dynasty (1271-1368) (y_m_m_a_00); Kyrgyz tribesman, late 19th century, circa 1865 (y_m_m_a_01); 雅克特古斯 文宗太子, Yuan dynasty (1271-1368) (y_m_m_c_00); Tipy narodnostei turkestanskago kraia. Cholak-Kazachki. Ai-kara 14258v, between 1865 and 1872 (y_r_f_a_00); Tatar woman XVIII century, 18 th century (y_r_f_y_00); COCHRANE(1825) p1.008 TATAR WOMAN AND CHILD, 1825 (y_r_f_y_01); Portrait of a man Met 13.228.36, Safavid dynasty era QS:P2348,Q161205 : 17 th century date QS (y_r_m_y_01).
+中村茂夫 (book author); 日本公論社臺灣支局 (publisher): Abe Hiroshi (b. 1878), circa 1925 (e_c_m_a_00).
+岸田劉生: 田村直臣七十歳記念之像, 1927 (e_c_m_o_03).
+故桂公爵記念事業会: Katsura Taro during the Boshin War, 1868 (e_i_m_y_02).
+미상 unknown: Kim jo soon, 미상 (e_r_m_a_04); Korea-Portrait of Kim Yuk-Joseon, circa 1650 (e_r_m_o_03).
+
+Конец списка портретов.
